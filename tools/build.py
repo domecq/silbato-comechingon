@@ -13,6 +13,8 @@ Entradas:
 Salida: dist/index.html (español), dist/en/index.html (inglés), CHANGELOG.md
 y los archivos de static/. dist/ se sube completo a cualquier hosting estático.
 """
+import argparse
+import base64
 import json
 import shutil
 import wave
@@ -47,6 +49,15 @@ def bits_wav(ruta):
 
 
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--vista-previa", action="store_true",
+                    help="variante para la vista previa en claude.ai, que no sirve .glb ni .stl: "
+                         "el visor carga el modelo como glTF embebido en .json")
+    ap.add_argument("--salida", default=None)
+    args = ap.parse_args()
+    global DIST
+    if args.salida:
+        DIST = Path(args.salida).resolve()
     textos = yaml.safe_load((SRC / "textos.yaml").read_text())
     versiones = yaml.safe_load((SRC / "versiones.yaml").read_text())
     muestras = json.loads((SRC / "muestras.json").read_text())["muestras"]
@@ -79,7 +90,10 @@ def main():
         js = {k: t["sonido"][k] for k in ("reproducir", "pausar", "copiado")}
         js["meses"] = t["pie"]["meses"]
         js["formato_fecha"] = t["pie"]["formato_fecha"]
+        glb = f"modelo/silbato_aprox_v{vs[0]['modelo']}.glb"
+        visor_src = raiz + (glb.replace(".glb", ".gltf.json") if args.vista_previa else glb)
         html = plantilla.render(
+            visor_src=visor_src,
             t=_marcar_html(t), v=vs[0], versiones=vs, muestras=muestras,
             raiz=raiz, otra_ruta=otra,
             ondas_json=_json_seguro(ondas), textos_js=_json_seguro(js))
@@ -87,8 +101,23 @@ def main():
         salida.parent.mkdir(parents=True, exist_ok=True)
         salida.write_text(html)
 
+    if args.vista_previa:
+        _a_gltf_json(DIST / f"modelo/silbato_aprox_v{versiones[0]['modelo']}.glb")
+        for f in (DIST / "modelo").glob("*"):
+            if f.suffix in (".glb", ".stl"):
+                f.unlink()
     _changelog(versiones)
     print(f"dist/ generado, versión {versiones[0]['version']}")
+
+
+def _a_gltf_json(glb):
+    """GLB -> glTF con el buffer embebido como data URI, guardado como .json."""
+    import pygltflib
+    g = pygltflib.GLTF2().load(str(glb))
+    datos = g.binary_blob()
+    g.buffers[0].uri = "data:application/octet-stream;base64," + base64.b64encode(datos).decode()
+    g._glb_data = None
+    glb.with_suffix(".gltf.json").write_text(g.to_json())
 
 
 def _marcar_html(t):
