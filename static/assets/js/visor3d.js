@@ -1,6 +1,11 @@
-/* Visor del modelo 3D. Carga el GLB indicado en data-glb cuando la sección
-   se acerca a la pantalla y dibuja solo cuando algo cambia. Para publicar un
-   modelo nuevo basta con cambiar el archivo (ver src/versiones.yaml). */
+/* Visor del modelo 3D. Carga el modelo indicado en data-glb cuando la sección
+   se acerca a la pantalla y dibuja solo cuando algo cambia.
+   Formatos aceptados en data-glb:
+     *.glb        binario glTF (sitio publicado)
+     *.b64.txt    el mismo GLB en base64 (vista previa en claude.ai, que no
+                  sirve .glb y no deja leer datos embebidos como data: URI)
+   El modelo se lee antes de crear el contexto WebGL, así un error del modelo
+   y un navegador sin WebGL dan mensajes distintos. */
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
@@ -10,16 +15,60 @@ const caja = document.querySelector('.visor');
 const estado = caja?.querySelector('.estado');
 const sinMovimiento = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-function iniciar() {
-  let renderer;
-  try {
-    renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-  } catch {
-    estado.textContent = caja.dataset.lError; return;
+function avisar(texto, fase, err) {
+  estado.textContent = texto;
+  caja.dataset.fase = fase;
+  if (err) console.error('[visor3d]', fase, err);
+}
+
+async function leerModelo(src) {
+  const r = await fetch(src);
+  if (!r.ok) throw new Error(`HTTP ${r.status} al leer ${src}`);
+  const total = +r.headers.get('content-length') || 0;
+  const lector = r.body?.getReader();
+  let datos;
+  if (lector) {
+    const partes = []; let leidos = 0;
+    for (;;) {
+      const { done, value } = await lector.read();
+      if (done) break;
+      partes.push(value); leidos += value.length;
+      estado.textContent = total
+        ? `${caja.dataset.lCargando} ${Math.round(leidos / total * 100)} %`
+        : `${caja.dataset.lCargando} ${(leidos / 1048576).toFixed(1)} MB`;
+    }
+    datos = new Uint8Array(leidos);
+    let o = 0; for (const p of partes) { datos.set(p, o); o += p.length; }
+  } else {
+    datos = new Uint8Array(await r.arrayBuffer());
   }
+  if (src.endsWith('.b64.txt')) {
+    const bin = atob(new TextDecoder().decode(datos).trim());
+    datos = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) datos[i] = bin.charCodeAt(i);
+  }
+  return new GLTFLoader().parseAsync(datos.buffer, '');
+}
+
+function crearRenderer() {
+  const prueba = document.createElement('canvas');
+  if (!(prueba.getContext('webgl2') || prueba.getContext('webgl'))) return null;
+  try { return new THREE.WebGLRenderer({ antialias: true, alpha: true }); } catch { return null; }
+}
+
+async function iniciar() {
+  let gltf;
+  try {
+    gltf = await leerModelo(caja.dataset.glb);
+  } catch (e) {
+    avisar(caja.dataset.lErrorModelo, 'error-modelo', e); return;
+  }
+  caja.dataset.modelo = 'ok';
+
+  const renderer = crearRenderer();
+  if (!renderer) { avisar(caja.dataset.lErrorWebgl, 'sin-webgl'); return; }
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.shadowMap.enabled = true;
   caja.prepend(renderer.domElement);
 
   const escena = new THREE.Scene();
@@ -56,7 +105,6 @@ function iniciar() {
     const mov = controles.update();
     if (mov || pendiente || controles.autoRotate) { renderer.render(escena, camara); pendiente = false; }
   }
-
   function reset() {
     camara.position.copy(inicial.pos); controles.target.copy(inicial.objetivo); controles.update(); pedir();
   }
@@ -68,20 +116,15 @@ function iniciar() {
   });
   caja.querySelector('[data-accion=reset]').addEventListener('click', reset);
 
-  new GLTFLoader().load(caja.dataset.glb, (gltf) => {
-    const obj = gltf.scene;
-    const bb = new THREE.Box3().setFromObject(obj);
-    obj.position.sub(bb.getCenter(new THREE.Vector3()));
-    obj.traverse((o) => { if (o.isMesh) { o.castShadow = o.receiveShadow = true; } });
-    escena.add(obj);
-    estado.remove();
-    reset();
-    if (!sinMovimiento) { controles.autoRotate = true; bGirar.setAttribute('aria-pressed', 'true'); }
-    caja.dataset.listo = '1';
-  }, (e) => {
-    if (e.total) estado.textContent = `${caja.dataset.lCargando} ${Math.round(e.loaded / e.total * 100)} %`;
-    else estado.textContent = `${caja.dataset.lCargando} ${(e.loaded / 1048576).toFixed(1)} MB`;
-  }, () => { estado.textContent = caja.dataset.lError; });
+  const obj = gltf.scene;
+  const bb = new THREE.Box3().setFromObject(obj);
+  obj.position.sub(bb.getCenter(new THREE.Vector3()));
+  escena.add(obj);
+  estado.remove();
+  reset();
+  if (!sinMovimiento) { controles.autoRotate = true; bGirar.setAttribute('aria-pressed', 'true'); }
+  caja.dataset.listo = '1';
+  caja.dataset.fase = 'listo';
 
   tam(); bucle();
   // permite revisar el visor sin animación (pruebas automáticas)

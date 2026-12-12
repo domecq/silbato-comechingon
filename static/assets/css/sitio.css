@@ -121,7 +121,7 @@ dd{margin:0}
 .visor{position:relative;aspect-ratio:1;max-height:78vh;width:100%;background:radial-gradient(circle at 50% 45%,#232843,#141726 70%);border-radius:2px;overflow:hidden}
 .visor canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:none}
 .visor canvas:active{cursor:grabbing}
-.estado{position:absolute;inset:0;display:grid;place-items:center;margin:0;font:14px var(--sans);color:var(--terc-suave)}
+.estado{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:24px 24px 72px;text-align:center;font:14px var(--sans);color:var(--terc-suave)}
 .visor-ctrl{position:absolute;left:0;right:0;bottom:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:12px 16px;font-size:13px;color:var(--terc-suave);background:linear-gradient(transparent,rgba(10,12,20,.7))}
 .visor-ctrl span{margin-right:auto}
 @media (max-width:600px){.visor-ctrl span{display:none}.visor-ctrl{justify-content:flex-end}}
