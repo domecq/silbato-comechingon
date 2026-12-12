@@ -6,6 +6,15 @@
 # Los enlaces públicos (#audios, #muestra-N, audio/silbato_muestra_N.wav)
 # no cambian entre versiones; el museo los usa como referencia.
 
+- version: "0.3.0"
+  fecha: "2026-12-12"
+  modelo: "0.3"
+  cambios:
+    es:
+      - "Modelo 3D v0.3: se corrige un espejado de la vista frontal y la decoración sigue las figuras 1 y 2; el zigzag derecho de la cara frontal se cierra en un rombo con una pequeña línea interior."
+    en:
+      - "3D model v0.3: a mirrored front view is fixed and the decoration follows figures 1 and 2; the right zigzag on the front closes into a rhombus with a small inner line."
+
 - version: "0.2.0"
   fecha: "2026-12-12"
   modelo: "0.2"

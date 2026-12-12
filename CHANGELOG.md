@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.3.0 · 2026-12-12
+
+* Modelo 3D v0.3: se corrige un espejado de la vista frontal y la decoración sigue las figuras 1 y 2; el zigzag derecho de la cara frontal se cierra en un rombo con una pequeña línea interior.
+
 ## 0.2.0 · 2026-12-12
 
 * Modelo 3D v0.2: contorno tomado de la silueta de la vista frontal, extremo superior redondeado en forma de gota, boca biselada y simulación de la rotura del orificio de suspensión.
