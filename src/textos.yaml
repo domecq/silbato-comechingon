@@ -1,0 +1,209 @@
+# Textos del sitio. Una sola plantilla (src/plantilla.html.j2) los usa para
+# generar cada idioma. Para agregar un idioma: copiar el bloque "en",
+# traducirlo y sumarlo a IDIOMAS en tools/build.py.
+
+es:
+  lang: es
+  titulo_doc: "Silbato comechingón de San Lorenzo"
+  descripcion_meta: "Sonido, fotografías y modelo 3D de un silbato cerámico atribuido a los comechingones, conservado en el Museo Comechingón de Cañada Larga, Traslasierra, Córdoba."
+  buscar_meta: "Página de colección sobre un silbato arqueológico de barro cocido de las Sierras de Córdoba. Se pueden escuchar y descargar siete grabaciones de la pieza, ver sus fotografías y girar un modelo 3D aproximado. Tiene el aspecto de una ficha de museo con tipografía serif y fotografía grande."
+  saltar: "Ir al contenido"
+  nav:
+    pieza: "La pieza"
+    sonido: "Sonido"
+    fotos: "Fotografías"
+    modelo: "Modelo 3D"
+    creditos: "Créditos"
+  otro_idioma: "English"
+  otro_idioma_lang: en
+  hero:
+    titulo: "Silbato comechingón de San Lorenzo"
+    bajada: "Aerófono globular de barro cocido, atribuido a los pueblos serranos llamados comechingones del período prehispánico tardío. Fue hallado hacia 2009 en San Lorenzo, Traslasierra, y se conserva en el Museo Comechingón de Cañada Larga, Córdoba, Argentina."
+    escuchar: "Escuchar las muestras"
+    alt: "Vista frontal del silbato junto a una cinta métrica, sobre fondo de terciopelo azul"
+    pie: "Vista frontal. Foto: N. E. Peralta."
+  ficha:
+    titulo: "Ficha"
+    filas:
+      - ["Dimensiones", "55 × 30 mm"]
+      - ["Material", "Barro cocido, arcilla local"]
+      - ["Embocadura", "Insuflación por el extremo superior"]
+      - ["Decoración", "Línea incisa en zigzag que rodea la pieza y remata en un rombo; el curador la interpreta como una serpiente"]
+      - ["Estado", "Porción sonora completa, sin restaurar; falta un fragmento del orificio de suspensión"]
+      - ["Procedencia", "San Lorenzo, Valle de Traslasierra, Córdoba; hallazgo en superficie hacia 2009"]
+      - ["Colección", "Museo Comechingón, Cañada Larga"]
+    fuente: "Fuente: Peralta (2026), a partir de la observación directa y de la entrevista a Alberto Cubria."
+  sonido:
+    titulo: "Sonido"
+    intro: "Siete muestras del silbato, ejecutado por Alberto Cubria y grabado en el Museo Comechingón. Cada muestra tiene su propio enlace para citarla o compartirla. El archivo WAV es la referencia sin compresión; el reproductor usa MP3."
+    reproducir: "Reproducir"
+    pausar: "Pausar"
+    duracion: "Duración"
+    formato: "Formato"
+    f0: "Frecuencia fundamental"
+    f0_pendiente: "En análisis"
+    descargar_wav: "WAV"
+    descargar_mp3: "MP3"
+    descargar: "Descargar"
+    copiar_enlace: "Copiar enlace"
+    copiado: "Enlace copiado"
+    nota_analisis: "El análisis espectral de estas muestras está en curso. Los valores de frecuencia fundamental se publicarán al completarse, con el método descripto en Peralta (2026)."
+    licencia_titulo: "Uso de las grabaciones"
+    licencia: "Las grabaciones se publican bajo licencia Creative Commons Atribución 4.0 Internacional (CC BY 4.0): se pueden usar, copiar y adaptar, también en museos y publicaciones, citando la fuente."
+    atribucion_label: "Atribución sugerida"
+    atribucion: "Silbato comechingón de San Lorenzo, muestras sonoras. Interpretación: Alberto Cubria. Grabación: Nicolás Ernesto Peralta. Museo Comechingón de Cañada Larga, 2026. CC BY 4.0."
+    seg: "s"
+    stereo: "estéreo"
+  fotos:
+    titulo: "Fotografías"
+    intro: "Siete vistas de la pieza. Fotos: N. E. Peralta."
+    anterior: "Anterior"
+    siguiente: "Siguiente"
+    figuras:
+      - ["Vista frontal, con cinta métrica como escala.", "Vista frontal del silbato junto a una cinta métrica"]
+      - ["Detalle de la decoración incisa serpentiforme.", "Silbato sostenido en la mano, con el orificio frontal y las incisiones en zigzag"]
+      - ["Vista posterior.", "Cara posterior del silbato con una línea incisa central y zigzags"]
+      - ["Vista del costado izquierdo, con el número de inventario.", "Costado izquierdo del silbato con zigzag inciso y un número escrito a mano"]
+      - ["Vista del costado derecho.", "Costado derecho del silbato con incisiones en zigzag"]
+      - ["Canal de insuflación, visto desde el extremo superior.", "Extremo superior del silbato con la boca circular de insuflación"]
+      - ["Rotura del orificio de suspensión.", "Extremo inferior del silbato con la fractura oscura del orificio de suspensión"]
+  modelo:
+    titulo: "Modelo 3D"
+    etiqueta: "Versión {v} · aproximación"
+    cargando: "Cargando modelo"
+    error: "No se pudo mostrar el modelo en este navegador."
+    ayuda: "Arrastrá para girar. Rueda o pellizco para acercar."
+    restablecer: "Restablecer vista"
+    girar: "Girar"
+    aviso_titulo: "Qué es y qué no es este modelo"
+    aviso:
+      - "Es una aproximación construida a partir de las siete fotografías y de la medida publicada de la pieza, 55 × 30 mm. No es un registro métrico."
+      - "El contorno se midió sobre la vista frontal; la profundidad se estimó a partir de las vistas laterales y del extremo superior."
+      - "La cavidad interior y el grosor de las paredes son hipotéticos. La decoración incisa está ubicada como esquema, no como copia fiel."
+      - "No se sabe aún si el orificio frontal comunica con la cavidad; en esta versión se lo representa abierto."
+    proxima: "Para una próxima versión se prevé un relevamiento fotogramétrico completo de la pieza, que permita un modelo métrico del exterior apto como base para réplicas."
+    descargas: "Descargar el modelo"
+    glb: "GLB, para visores y web"
+    stl: "STL, para impresión 3D"
+  creditos:
+    titulo: "Créditos"
+    filas:
+      - ["Pieza", "Colección del Museo Comechingón de Cañada Larga, Traslasierra, Córdoba"]
+      - ["Interpretación", "Alberto Cubria, curador y cofundador del museo"]
+      - ["Grabación, selección y procesamiento", "Nicolás Ernesto Peralta"]
+      - ["Fotografías", "Nicolás Ernesto Peralta"]
+      - ["Modelo 3D", "Reconstrucción paramétrica a partir de las fotografías, Nicolás Ernesto Peralta"]
+      - ["Investigación", "«Tras los sonidos de las Sierras Centrales de Argentina», UNTREF virtual"]
+    citar_titulo: "Cómo citar esta página"
+    citar: "Peralta, N. E. (2026). <i>Silbato comechingón de San Lorenzo: sonido, fotografías y modelo 3D</i> (Versión {v}) [Sitio web]. Recuperado el <span data-hoy></span> de <span data-url></span>"
+    copiar_cita: "Copiar cita"
+    cita_copiada: "Cita copiada"
+  pie:
+    version: "Versión"
+    cambios: "Registro de cambios"
+    museo: "Museo Comechingón de Cañada Larga"
+    meses: ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"]
+    formato_fecha: "{d} de {m} de {a}"
+
+en:
+  lang: en
+  titulo_doc: "Comechingón whistle from San Lorenzo"
+  descripcion_meta: "Sound, photographs and a 3D model of a ceramic whistle attributed to the Comechingón peoples, held at the Museo Comechingón de Cañada Larga, Traslasierra, Córdoba, Argentina."
+  buscar_meta: "Collection page for an archaeological fired clay whistle from the Sierras of Córdoba, Argentina. Visitors can listen to and download seven recordings of the piece, browse its photographs and rotate an approximate 3D model. It looks like a museum object record with serif type and large photography."
+  saltar: "Skip to content"
+  nav:
+    pieza: "The object"
+    sonido: "Sound"
+    fotos: "Photographs"
+    modelo: "3D model"
+    creditos: "Credits"
+  otro_idioma: "Español"
+  otro_idioma_lang: es
+  hero:
+    titulo: "Comechingón whistle from San Lorenzo"
+    bajada: "A globular aerophone of fired clay, attributed to the highland peoples known as Comechingones in the Late Prehispanic period. It was found around 2009 in San Lorenzo, Traslasierra, and is held at the Museo Comechingón de Cañada Larga, Córdoba, Argentina."
+    escuchar: "Listen to the samples"
+    alt: "Front view of the whistle next to a measuring tape, on blue velvet"
+    pie: "Front view. Photo: N. E. Peralta."
+  ficha:
+    titulo: "Object record"
+    filas:
+      - ["Dimensions", "55 × 30 mm"]
+      - ["Material", "Fired clay, local clay"]
+      - ["Mouth", "Blown across the upper end"]
+      - ["Decoration", "An incised zigzag line that circles the piece and ends in a rhombus; the curator reads it as a snake"]
+      - ["Condition", "Sounding body complete and unrestored; part of the suspension hole is missing"]
+      - ["Provenance", "San Lorenzo, Traslasierra Valley, Córdoba; surface find around 2009"]
+      - ["Collection", "Museo Comechingón, Cañada Larga"]
+    fuente: "Source: Peralta (2026), based on direct observation and an interview with Alberto Cubria."
+  sonido:
+    titulo: "Sound"
+    intro: "Seven samples of the whistle, played by Alberto Cubria and recorded at the Museo Comechingón. Each sample has its own link for citing or sharing. The WAV file is the uncompressed reference; the player streams MP3."
+    reproducir: "Play"
+    pausar: "Pause"
+    duracion: "Duration"
+    formato: "Format"
+    f0: "Fundamental frequency"
+    f0_pendiente: "Under analysis"
+    descargar_wav: "WAV"
+    descargar_mp3: "MP3"
+    descargar: "Download"
+    copiar_enlace: "Copy link"
+    copiado: "Link copied"
+    nota_analisis: "Spectral analysis of these samples is in progress. Fundamental frequency values will be published once it is complete, using the method described in Peralta (2026)."
+    licencia_titulo: "Using the recordings"
+    licencia: "The recordings are published under a Creative Commons Attribution 4.0 International licence (CC BY 4.0): they may be used, copied and adapted, including by museums and in publications, with credit to the source."
+    atribucion_label: "Suggested credit"
+    atribucion: "Comechingón whistle from San Lorenzo, sound samples. Performed by Alberto Cubria. Recorded by Nicolás Ernesto Peralta. Museo Comechingón de Cañada Larga, 2026. CC BY 4.0."
+    seg: "s"
+    stereo: "stereo"
+  fotos:
+    titulo: "Photographs"
+    intro: "Seven views of the piece. Photos: N. E. Peralta."
+    anterior: "Previous"
+    siguiente: "Next"
+    figuras:
+      - ["Front view, with a measuring tape for scale.", "Front view of the whistle next to a measuring tape"]
+      - ["Detail of the incised snake decoration.", "The whistle held in a hand, showing the front hole and zigzag incisions"]
+      - ["Back view.", "Back of the whistle with a central incised line and zigzags"]
+      - ["Left side, with the inventory number.", "Left side of the whistle with an incised zigzag and a handwritten number"]
+      - ["Right side.", "Right side of the whistle with zigzag incisions"]
+      - ["Blowing channel, seen from the upper end.", "Upper end of the whistle with the round blowing mouth"]
+      - ["Broken suspension hole.", "Lower end of the whistle with the dark fracture of the suspension hole"]
+  modelo:
+    titulo: "3D model"
+    etiqueta: "Version {v} · approximation"
+    cargando: "Loading model"
+    error: "The model could not be shown in this browser."
+    ayuda: "Drag to rotate. Scroll or pinch to zoom."
+    restablecer: "Reset view"
+    girar: "Rotate"
+    aviso_titulo: "What this model is and is not"
+    aviso:
+      - "It is an approximation built from the seven photographs and the published size of the piece, 55 × 30 mm. It is not a metric record."
+      - "The outline was measured on the front view; depth was estimated from the side views and the upper end."
+      - "The inner cavity and wall thickness are hypothetical. The incised decoration is placed schematically, not copied faithfully."
+      - "It is not yet known whether the front hole opens into the cavity; this version shows it open."
+    proxima: "A full photogrammetric survey of the piece is planned for a later version, to obtain a metric model of the exterior suitable as a basis for replicas."
+    descargas: "Download the model"
+    glb: "GLB, for viewers and the web"
+    stl: "STL, for 3D printing"
+  creditos:
+    titulo: "Credits"
+    filas:
+      - ["Object", "Collection of the Museo Comechingón de Cañada Larga, Traslasierra, Córdoba"]
+      - ["Performance", "Alberto Cubria, curator and cofounder of the museum"]
+      - ["Recording, selection and processing", "Nicolás Ernesto Peralta"]
+      - ["Photographs", "Nicolás Ernesto Peralta"]
+      - ["3D model", "Parametric reconstruction from the photographs, Nicolás Ernesto Peralta"]
+      - ["Research", "“Tras los sonidos de las Sierras Centrales de Argentina”, UNTREF virtual"]
+    citar_titulo: "How to cite this page"
+    citar: "Peralta, N. E. (2026). <i>Silbato comechingón de San Lorenzo: sonido, fotografías y modelo 3D</i> (Version {v}) [Website]. Retrieved <span data-hoy></span>, from <span data-url></span>"
+    copiar_cita: "Copy citation"
+    cita_copiada: "Citation copied"
+  pie:
+    version: "Version"
+    cambios: "Changelog"
+    museo: "Museo Comechingón de Cañada Larga"
+    meses: ["January","February","March","April","May","June","July","August","September","October","November","December"]
+    formato_fecha: "{m} {d}, {a}"

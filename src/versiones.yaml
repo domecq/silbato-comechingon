@@ -1,0 +1,18 @@
+# Registro de versiones. La primera entrada es la versión vigente.
+# Esquema: MAYOR.MENOR.PARCHE
+#   MAYOR: cambia la estructura o se rompen enlaces públicos (evitarlo).
+#   MENOR: contenido nuevo (análisis, modelo nuevo, sección nueva).
+#   PARCHE: correcciones de texto o de estilo.
+# Los enlaces públicos (#audios, #muestra-N, audio/silbato_muestra_N.wav)
+# no cambian entre versiones; el museo los usa como referencia.
+
+- version: "0.1.0"
+  fecha: "2026-12-12"
+  modelo: "0.1"
+  cambios:
+    es:
+      - "Primera publicación: ficha de la pieza, siete muestras sonoras con reproductor y descarga, fotografías y modelo 3D aproximado (v0.1)."
+      - "Versión en inglés."
+    en:
+      - "First release: object record, seven sound samples with player and download, photographs and approximate 3D model (v0.1)."
+      - "English version."

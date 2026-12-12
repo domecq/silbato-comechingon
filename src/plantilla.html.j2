@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="{{ t.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ t.titulo_doc }}</title>
+<meta name="claude:search" content="{{ t.buscar_meta }}">
+<meta name="description" content="{{ t.descripcion_meta }}">
+<meta name="generator" content="silbato-sitio {{ v.version }}">
+<meta property="og:title" content="{{ t.titulo_doc }}">
+<meta property="og:description" content="{{ t.descripcion_meta }}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{ raiz }}assets/img/silbato_fig_1_1600.webp">
+<link rel="alternate" hreflang="{{ t.otro_idioma_lang }}" href="{{ otra_ruta }}">
+<link rel="icon" href="{{ raiz }}assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="{{ raiz }}assets/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ raiz }}assets/css/sitio.css?v={{ v.version }}">
+</head>
+<body>
+<a class="saltar" href="#contenido">{{ t.saltar }}</a>
+
+<header class="barra">
+  <div class="ancho barra-in">
+    <a class="marca" href="#pieza">{{ t.titulo_doc }}</a>
+    <nav aria-label="Secciones">
+      <a href="#pieza">{{ t.nav.pieza }}</a>
+      <a href="#audios">{{ t.nav.sonido }}</a>
+      <a href="#fotografias">{{ t.nav.fotos }}</a>
+      <a href="#modelo-3d">{{ t.nav.modelo }}</a>
+      <a href="#creditos">{{ t.nav.creditos }}</a>
+      <a class="idioma" href="{{ otra_ruta }}" hreflang="{{ t.otro_idioma_lang }}" lang="{{ t.otro_idioma_lang }}" data-idioma>{{ t.otro_idioma }}</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+<section id="pieza" class="hero">
+  <div class="ancho hero-in">
+    <div class="hero-txt">
+      <h1>{{ t.hero.titulo }}</h1>
+      <p class="bajada">{{ t.hero.bajada }}</p>
+      <a class="boton" href="#audios">{{ t.hero.escuchar }}</a>
+    </div>
+    <figure class="hero-foto">
+      <img src="{{ raiz }}assets/img/silbato_fig_1_1600.webp"
+           srcset="{{ raiz }}assets/img/silbato_fig_1_800.webp 800w, {{ raiz }}assets/img/silbato_fig_1_1600.webp 1600w"
+           sizes="(max-width: 900px) 100vw, 60vw" width="1600" height="963"
+           alt="{{ t.hero.alt }}" fetchpriority="high">
+      <figcaption>{{ t.hero.pie }}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="ficha" aria-labelledby="ficha-t">
+  <div class="ancho">
+    <h2 id="ficha-t">{{ t.ficha.titulo }}</h2>
+    <dl>
+      {% for k, val in t.ficha.filas %}<div><dt>{{ k }}</dt><dd>{{ val }}</dd></div>
+      {% endfor %}
+    </dl>
+    <p class="fuente">{{ t.ficha.fuente }}</p>
+  </div>
+</section>
+
+<section id="audios" class="sonido" aria-labelledby="audios-t">
+  <div class="ancho">
+    <h2 id="audios-t">{{ t.sonido.titulo }}</h2>
+    <p class="intro">{{ t.sonido.intro }}</p>
+    <ol class="muestras">
+    {% for m in muestras %}
+      <li id="muestra-{{ m.id }}" class="muestra" data-n="{{ m.id }}">
+        <span class="num" aria-hidden="true">{{ m.id }}</span>
+        <div class="m-cab">
+          <h3>{{ m.titulo[t.lang] }}</h3>
+          {% if m.descripcion[t.lang] %}<p>{{ m.descripcion[t.lang] }}</p>{% endif %}
+        </div>
+        <div class="m-player">
+          <button class="play" type="button" aria-label="{{ t.sonido.reproducir }} {{ m.titulo[t.lang] }}"
+                  data-l-play="{{ t.sonido.reproducir }} {{ m.titulo[t.lang] }}" data-l-pause="{{ t.sonido.pausar }} {{ m.titulo[t.lang] }}">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5v14l11-7z"/><path class="i-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+          </button>
+          <canvas class="onda" role="slider" tabindex="0" aria-label="{{ m.titulo[t.lang] }}" aria-valuemin="0" aria-valuemax="{{ m.duracion_s }}" aria-valuenow="0"></canvas>
+          <span class="tiempo"><span data-t>0:00</span> / {{ m.duracion_txt }}</span>
+          <audio preload="none" src="{{ raiz }}audio/{{ m.archivo }}.mp3"></audio>
+        </div>
+        <dl class="m-datos">
+          <div><dt>{{ t.sonido.duracion }}</dt><dd>{{ m.duracion_es if t.lang == 'es' else m.duracion_en }} {{ t.sonido.seg }}</dd></div>
+          <div><dt>{{ t.sonido.formato }}</dt><dd>WAV {{ m.sr_txt[t.lang] }} kHz, {{ m.bits }} bit, {{ t.sonido.stereo if m.canales == 2 else 'mono' }}</dd></div>
+          <div><dt>{{ t.sonido.f0 }}</dt><dd>{% if m.f0 %}{{ m.f0 }}{% else %}{{ t.sonido.f0_pendiente }}{% endif %}</dd></div>
+        </dl>
+        <div class="m-acciones">
+          <span class="lbl">{{ t.sonido.descargar }}</span>
+          <a href="{{ raiz }}audio/{{ m.archivo }}.wav" download>{{ t.sonido.descargar_wav }}</a>
+          <a href="{{ raiz }}audio/{{ m.archivo }}.mp3" download>{{ t.sonido.descargar_mp3 }}</a>
+          <button type="button" class="link" data-copiar="#muestra-{{ m.id }}" data-ok="{{ t.sonido.copiado }}">{{ t.sonido.copiar_enlace }}</button>
+        </div>
+      </li>
+    {% endfor %}
+    </ol>
+    <p class="nota">{{ t.sonido.nota_analisis }}</p>
+    <div class="licencia">
+      <h3>{{ t.sonido.licencia_titulo }}</h3>
+      <p>{{ t.sonido.licencia }} <a href="https://creativecommons.org/licenses/by/4.0/deed.{{ t.lang }}" rel="license">CC BY 4.0</a></p>
+      <p><span class="lbl">{{ t.sonido.atribucion_label }}</span> {{ t.sonido.atribucion }}</p>
+    </div>
+  </div>
+</section>
+
+<section id="fotografias" class="fotos" aria-labelledby="fotos-t">
+  <div class="ancho">
+    <div class="fotos-cab">
+      <h2 id="fotos-t">{{ t.fotos.titulo }}</h2>
+      <div class="flechas">
+        <button type="button" data-dir="-1" aria-label="{{ t.fotos.anterior }}">←</button>
+        <button type="button" data-dir="1" aria-label="{{ t.fotos.siguiente }}">→</button>
+      </div>
+    </div>
+    <p class="intro">{{ t.fotos.intro }}</p>
+  </div>
+  <div class="carrusel" tabindex="0" aria-label="{{ t.fotos.titulo }}">
+    {% for pie, alt in t.fotos.figuras %}
+    <figure id="figura-{{ loop.index }}">
+      <img src="{{ raiz }}assets/img/silbato_fig_{{ loop.index }}_800.webp"
+           srcset="{{ raiz }}assets/img/silbato_fig_{{ loop.index }}_800.webp 800w, {{ raiz }}assets/img/silbato_fig_{{ loop.index }}_1600.webp 1600w"
+           sizes="(max-width: 700px) 85vw, 560px" loading="lazy" alt="{{ alt }}">
+      <figcaption><b>{{ loop.index }}</b> {{ pie }}</figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="modelo-3d" class="modelo" aria-labelledby="modelo-t">
+  <div class="ancho modelo-in">
+    <div class="visor" data-glb="{{ raiz }}modelo/silbato_aprox_v{{ v.modelo }}.glb"
+         data-l-cargando="{{ t.modelo.cargando }}" data-l-error="{{ t.modelo.error }}">
+      <p class="estado" aria-live="polite">{{ t.modelo.cargando }}</p>
+      <div class="visor-ctrl">
+        <span>{{ t.modelo.ayuda }}</span>
+        <button type="button" data-accion="girar" aria-pressed="false">{{ t.modelo.girar }}</button>
+        <button type="button" data-accion="reset">{{ t.modelo.restablecer }}</button>
+      </div>
+    </div>
+    <div class="modelo-txt">
+      <h2 id="modelo-t">{{ t.modelo.titulo }}</h2>
+      <p class="sello">{{ t.modelo.etiqueta | replace('{v}', v.modelo) }}</p>
+      <h3>{{ t.modelo.aviso_titulo }}</h3>
+      <ul>{% for p in t.modelo.aviso %}<li>{{ p }}</li>{% endfor %}</ul>
+      <p>{{ t.modelo.proxima }}</p>
+      <h3>{{ t.modelo.descargas }}</h3>
+      <p class="descargas">
+        <a href="{{ raiz }}modelo/silbato_aprox_v{{ v.modelo }}.glb" download>{{ t.modelo.glb }}</a>
+        <a href="{{ raiz }}modelo/silbato_aprox_v{{ v.modelo }}.stl" download>{{ t.modelo.stl }}</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="creditos" class="creditos" aria-labelledby="creditos-t">
+  <div class="ancho creditos-in">
+    <div>
+      <h2 id="creditos-t">{{ t.creditos.titulo }}</h2>
+      <dl>
+        {% for k, val in t.creditos.filas %}<div><dt>{{ k }}</dt><dd>{{ val }}</dd></div>
+        {% endfor %}
+      </dl>
+    </div>
+    <div>
+      <h2>{{ t.creditos.citar_titulo }}</h2>
+      <p class="cita" id="cita">{{ t.creditos.citar | replace('{v}', v.version) }}</p>
+      <button type="button" class="boton claro" data-copiar-cita data-ok="{{ t.creditos.cita_copiada }}">{{ t.creditos.copiar_cita }}</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="ancho pie-in">
+    <p>{{ t.pie.version }} {{ v.version }} · {{ v.fecha_txt }} · {{ t.pie.museo }}</p>
+    <details>
+      <summary>{{ t.pie.cambios }}</summary>
+      {% for r in versiones %}
+      <h3>{{ r.version }} · {{ r.fecha_txt }}</h3>
+      <ul>{% for c in r.cambios[t.lang] %}<li>{{ c }}</li>{% endfor %}</ul>
+      {% endfor %}
+    </details>
+    <a class="idioma" href="{{ otra_ruta }}" hreflang="{{ t.otro_idioma_lang }}" lang="{{ t.otro_idioma_lang }}" data-idioma>{{ t.otro_idioma }}</a>
+  </div>
+</footer>
+
+<script type="application/json" id="ondas">{{ ondas_json }}</script>
+<script type="application/json" id="textos-js">{{ textos_js }}</script>
+<script src="{{ raiz }}assets/js/sitio.js?v={{ v.version }}" defer></script>
+<script type="importmap">{"imports":{"three":"./{{ raiz }}assets/vendor/three/three.module.min.js","three/addons/":"./{{ raiz }}assets/vendor/three/addons/"}}</script>
+<script type="module" src="{{ raiz }}assets/js/visor3d.js?v={{ v.version }}"></script>
+</body>
+</html>

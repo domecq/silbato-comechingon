@@ -1,0 +1,145 @@
+{
+ "version_datos": 1,
+ "muestras": [
+  {
+   "id": 1,
+   "archivo": "silbato_muestra_1",
+   "titulo": {
+    "es": "Muestra 1",
+    "en": "Sample 1"
+   },
+   "descripcion": {
+    "es": "Ataques cortos y variación de altura.",
+    "en": "Short attacks and changes in pitch."
+   },
+   "registro": {
+    "fecha": null,
+    "lugar": null,
+    "interprete": null,
+    "microfono": null,
+    "interfaz": null
+   },
+   "f0": null
+  },
+  {
+   "id": 2,
+   "archivo": "silbato_muestra_2",
+   "titulo": {
+    "es": "Muestra 2",
+    "en": "Sample 2"
+   },
+   "descripcion": {
+    "es": "Cambios de altura y glissando.",
+    "en": "Pitch changes and glissando."
+   },
+   "registro": {
+    "fecha": null,
+    "lugar": null,
+    "interprete": null,
+    "microfono": null,
+    "interfaz": null
+   },
+   "f0": null
+  },
+  {
+   "id": 3,
+   "archivo": "silbato_muestra_3",
+   "titulo": {
+    "es": "Muestra 3",
+    "en": "Sample 3"
+   },
+   "descripcion": {
+    "es": "Exploración sonora: cambios de altura y ataques rápidos.",
+    "en": "Sound exploration: pitch changes and quick attacks."
+   },
+   "registro": {
+    "fecha": null,
+    "lugar": null,
+    "interprete": null,
+    "microfono": null,
+    "interfaz": null
+   },
+   "f0": null
+  },
+  {
+   "id": 4,
+   "archivo": "silbato_muestra_4",
+   "titulo": {
+    "es": "Muestra 4",
+    "en": "Sample 4"
+   },
+   "descripcion": {
+    "es": "Exploración sonora: notas cortas, notas tenidas y cambios de altura.",
+    "en": "Sound exploration: short notes, sustained notes and pitch changes."
+   },
+   "registro": {
+    "fecha": null,
+    "lugar": null,
+    "interprete": null,
+    "microfono": null,
+    "interfaz": null
+   },
+   "f0": null
+  },
+  {
+   "id": 5,
+   "archivo": "silbato_muestra_5",
+   "titulo": {
+    "es": "Muestra 5",
+    "en": "Sample 5"
+   },
+   "descripcion": {
+    "es": "Exploración sonora: notas tenidas y cambios de altura.",
+    "en": "Sound exploration: sustained notes and pitch changes."
+   },
+   "registro": {
+    "fecha": null,
+    "lugar": null,
+    "interprete": null,
+    "microfono": null,
+    "interfaz": null
+   },
+   "f0": null
+  },
+  {
+   "id": 6,
+   "archivo": "silbato_muestra_6",
+   "titulo": {
+    "es": "Muestra 6",
+    "en": "Sample 6"
+   },
+   "descripcion": {
+    "es": "Posibilidades sonoras con glissando y melodía.",
+    "en": "Sound possibilities with glissando and melody."
+   },
+   "registro": {
+    "fecha": null,
+    "lugar": null,
+    "interprete": null,
+    "microfono": null,
+    "interfaz": null
+   },
+   "f0": null
+  },
+  {
+   "id": 7,
+   "archivo": "silbato_muestra_7",
+   "titulo": {
+    "es": "Muestra 7",
+    "en": "Sample 7"
+   },
+   "descripcion": {
+    "es": "Posibilidades sonoras con glissando y melodía.",
+    "en": "Sound possibilities with glissando and melody."
+   },
+   "registro": {
+    "fecha": null,
+    "lugar": null,
+    "interprete": null,
+    "microfono": null,
+    "interfaz": null
+   },
+   "f0": null
+  }
+ ]
+}
