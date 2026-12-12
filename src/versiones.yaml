@@ -6,6 +6,17 @@
 # Los enlaces públicos (#audios, #muestra-N, audio/silbato_muestra_N.wav)
 # no cambian entre versiones; el museo los usa como referencia.
 
+- version: "0.2.0"
+  fecha: "2026-12-12"
+  modelo: "0.2"
+  cambios:
+    es:
+      - "Modelo 3D v0.2: contorno tomado de la silueta de la vista frontal, extremo superior redondeado en forma de gota, boca biselada y simulación de la rotura del orificio de suspensión."
+      - "El modelo v0.1 sigue disponible en modelo/silbato_aprox_v0.1.glb."
+    en:
+      - "3D model v0.2: outline taken from the front view silhouette, drop shaped rounded top, bevelled mouth and a simulated break of the suspension hole."
+      - "Model v0.1 remains available at modelo/silbato_aprox_v0.1.glb."
+
 - version: "0.1.0"
   fecha: "2026-12-12"
   modelo: "0.1"

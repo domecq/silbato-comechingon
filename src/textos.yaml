@@ -79,7 +79,8 @@ es:
     aviso_titulo: "Qué es y qué no es este modelo"
     aviso:
       - "Es una aproximación construida a partir de las siete fotografías y de la medida publicada de la pieza, 55 × 30 mm. No es un registro métrico."
-      - "El contorno se midió sobre la vista frontal; la profundidad se estimó a partir de las vistas laterales y del extremo superior."
+      - "El contorno frontal se tomó de la silueta de la vista frontal (figura 1), escalada a las medidas publicadas; la profundidad se estimó a partir de las vistas laterales y del extremo superior."
+      - "La rotura del orificio de suspensión está simulada: la superficie de fractura es irregular a propósito y la posición del orificio original es una hipótesis."
       - "La cavidad interior y el grosor de las paredes son hipotéticos. La decoración incisa está ubicada como esquema, no como copia fiel."
       - "No se sabe aún si el orificio frontal comunica con la cavidad; en esta versión se lo representa abierto."
     proxima: "Para una próxima versión se prevé un relevamiento fotogramétrico completo de la pieza, que permita un modelo métrico del exterior apto como base para réplicas."
@@ -183,7 +184,8 @@ en:
     aviso_titulo: "What this model is and is not"
     aviso:
       - "It is an approximation built from the seven photographs and the published size of the piece, 55 × 30 mm. It is not a metric record."
-      - "The outline was measured on the front view; depth was estimated from the side views and the upper end."
+      - "The front outline was taken from the silhouette in the front view (figure 1), scaled to the published size; depth was estimated from the side views and the upper end."
+      - "The break of the suspension hole is simulated: the fracture surface is deliberately irregular and the position of the original hole is a hypothesis."
       - "The inner cavity and wall thickness are hypothetical. The incised decoration is placed schematically, not copied faithfully."
       - "It is not yet known whether the front hole opens into the cavity; this version shows it open."
     proxima: "A full photogrammetric survey of the piece is planned for a later version, to obtain a metric model of the exterior suitable as a basis for replicas."
