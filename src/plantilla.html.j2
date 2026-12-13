@@ -143,14 +143,15 @@
     </div>
     <div class="modelo-txt">
       <h2 id="modelo-t">{{ t.modelo.titulo }}</h2>
-      <p class="sello">{{ t.modelo.etiqueta | replace('{v}', v.modelo) }}</p>
-      <h3>{{ t.modelo.aviso_titulo }}</h3>
-      <ul>{% for p in t.modelo.aviso %}<li>{{ p }}</li>{% endfor %}</ul>
+      {% set tm = t.modelo.tipos[v.modelo.tipo] %}
+      <p class="sello">{{ tm.etiqueta | replace('{v}', v.modelo.version) }}</p>
+      <h3>{{ tm.aviso_titulo }}</h3>
+      <ul>{% for p in tm.aviso %}<li>{{ p }}</li>{% endfor %}</ul>
       <p>{{ t.modelo.proxima }}</p>
       <h3>{{ t.modelo.descargas }}</h3>
       <p class="descargas">
-        <a href="{{ raiz }}modelo/silbato_aprox_v{{ v.modelo }}.glb" download>{{ t.modelo.glb }}</a>
-        <a href="{{ raiz }}modelo/silbato_aprox_v{{ v.modelo }}.stl" download>{{ t.modelo.stl }}</a>
+        <a href="{{ raiz }}modelo/{{ v.modelo.glb }}" download>{{ t.modelo.glb }}</a>
+        <a href="{{ raiz }}modelo/{{ v.modelo.stl }}" download>{{ t.modelo.stl }}</a>
       </p>
     </div>
   </div>

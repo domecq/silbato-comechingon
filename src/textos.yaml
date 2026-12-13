@@ -69,20 +69,30 @@ es:
       - ["Rotura del orificio de suspensión.", "Extremo inferior del silbato con la fractura oscura del orificio de suspensión"]
   modelo:
     titulo: "Modelo 3D"
-    etiqueta: "Versión {v} · aproximación"
     cargando: "Cargando modelo"
     error_modelo: "No se pudo leer el archivo del modelo. Podés descargarlo más abajo."
     error_webgl: "Este navegador no tiene WebGL activo, que hace falta para ver el modelo en 3D. Podés descargarlo más abajo."
     ayuda: "Arrastrá para girar. Rueda o pellizco para acercar."
     restablecer: "Restablecer vista"
     girar: "Girar"
-    aviso_titulo: "Qué es y qué no es este modelo"
-    aviso:
-      - "Es una aproximación construida a partir de las siete fotografías y de la medida publicada de la pieza, 55 × 30 mm. No es un registro métrico."
-      - "El contorno frontal se tomó de la silueta de la vista frontal (figura 1), escalada a las medidas publicadas; la profundidad se estimó a partir de las vistas laterales y del extremo superior."
-      - "La rotura del orificio de suspensión está simulada: la superficie de fractura es irregular a propósito y la posición del orificio original es una hipótesis."
-      - "La cavidad interior y el grosor de las paredes son hipotéticos. La decoración incisa está ubicada como esquema, no como copia fiel."
-      - "No se sabe aún si el orificio frontal comunica con la cavidad; en esta versión se lo representa abierto."
+    tipos:
+      aprox:
+        etiqueta: "Versión {v} · aproximación"
+        aviso_titulo: "Qué es y qué no es este modelo"
+        aviso:
+          - "Es una aproximación construida a partir de las siete fotografías y de la medida publicada de la pieza, 55 × 30 mm. No es un registro métrico."
+          - "El contorno frontal se tomó de la silueta de la vista frontal (figura 1), escalada a las medidas publicadas; la profundidad se estimó a partir de las vistas laterales y del extremo superior."
+          - "La rotura del orificio de suspensión está simulada: la superficie de fractura es irregular a propósito y la posición del orificio original es una hipótesis."
+          - "La cavidad interior y el grosor de las paredes son hipotéticos. La decoración incisa está ubicada como esquema, no como copia fiel."
+          - "No se sabe aún si el orificio frontal comunica con la cavidad; en esta versión se lo representa abierto."
+      texturizado:
+        etiqueta: "Versión {v} · prueba texturizada"
+        aviso_titulo: "Sobre este modelo"
+        aviso:
+          - "Es una versión de prueba, más detallada que las aproximaciones anteriores y con color aplicado sobre la superficie."
+          - "Medidas del modelo: 57 × 33 × 30 mm. Las publicadas para la pieza son 55 × 30 mm."
+          - "El método con que se elaboró se documentará en la próxima versión de esta página."
+          - "Las aproximaciones paramétricas anteriores (versiones 0.1 a 0.3) se conservan en el repositorio del sitio."
     proxima: "Para una próxima versión se prevé un relevamiento fotogramétrico completo de la pieza, que permita un modelo métrico del exterior apto como base para réplicas."
     descargas: "Descargar el modelo"
     glb: "GLB, para visores y web"
@@ -174,20 +184,30 @@ en:
       - ["Broken suspension hole.", "Lower end of the whistle with the dark fracture of the suspension hole"]
   modelo:
     titulo: "3D model"
-    etiqueta: "Version {v} · approximation"
     cargando: "Loading model"
     error_modelo: "The model file could not be read. You can download it below."
     error_webgl: "This browser does not have WebGL enabled, which is needed to view the model in 3D. You can download it below."
     ayuda: "Drag to rotate. Scroll or pinch to zoom."
     restablecer: "Reset view"
     girar: "Rotate"
-    aviso_titulo: "What this model is and is not"
-    aviso:
-      - "It is an approximation built from the seven photographs and the published size of the piece, 55 × 30 mm. It is not a metric record."
-      - "The front outline was taken from the silhouette in the front view (figure 1), scaled to the published size; depth was estimated from the side views and the upper end."
-      - "The break of the suspension hole is simulated: the fracture surface is deliberately irregular and the position of the original hole is a hypothesis."
-      - "The inner cavity and wall thickness are hypothetical. The incised decoration is placed schematically, not copied faithfully."
-      - "It is not yet known whether the front hole opens into the cavity; this version shows it open."
+    tipos:
+      aprox:
+        etiqueta: "Version {v} · approximation"
+        aviso_titulo: "What this model is and is not"
+        aviso:
+          - "It is an approximation built from the seven photographs and the published size of the piece, 55 × 30 mm. It is not a metric record."
+          - "The front outline was taken from the silhouette in the front view (figure 1), scaled to the published size; depth was estimated from the side views and the upper end."
+          - "The break of the suspension hole is simulated: the fracture surface is deliberately irregular and the position of the original hole is a hypothesis."
+          - "The inner cavity and wall thickness are hypothetical. The incised decoration is placed schematically, not copied faithfully."
+          - "It is not yet known whether the front hole opens into the cavity; this version shows it open."
+      texturizado:
+        etiqueta: "Version {v} · textured test"
+        aviso_titulo: "About this model"
+        aviso:
+          - "This is a test version, more detailed than the earlier approximations and with colour applied to the surface."
+          - "Model size: 57 × 33 × 30 mm. The published size of the piece is 55 × 30 mm."
+          - "The method used to make it will be documented in the next version of this page."
+          - "The earlier parametric approximations (versions 0.1 to 0.3) are kept in the site repository."
     proxima: "A full photogrammetric survey of the piece is planned for a later version, to obtain a metric model of the exterior suitable as a basis for replicas."
     descargas: "Download the model"
     glb: "GLB, for viewers and the web"

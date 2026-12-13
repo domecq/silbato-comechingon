@@ -87,7 +87,7 @@ async function iniciar() {
   controles.minDistance = 0.05;
   controles.maxDistance = 0.4;
   controles.autoRotateSpeed = 1.6;
-  const inicial = { pos: new THREE.Vector3(0.02, 0.022, 0.17), objetivo: new THREE.Vector3() };
+  const inicial = { pos: new THREE.Vector3(0, 0.01, 0.13), objetivo: new THREE.Vector3() };
 
   let pendiente = true;
   const pedir = () => { pendiente = true; };
@@ -116,10 +116,16 @@ async function iniciar() {
   });
   caja.querySelector('[data-accion=reset]').addEventListener('click', reset);
 
-  const obj = gltf.scene;
-  const bb = new THREE.Box3().setFromObject(obj);
-  obj.position.sub(bb.getCenter(new THREE.Vector3()));
-  escena.add(obj);
+  // Los modelos se guardan con la boca hacia arriba (+Y) y el frente hacia +Z.
+  // Se muestran acostados, como en las figuras 2 a 5: boca a la izquierda,
+  // extremo roto a la derecha, cara frontal hacia la cámara.
+  const pieza = new THREE.Group();
+  pieza.add(gltf.scene);
+  pieza.rotation.z = Math.PI / 2;
+  pieza.updateMatrixWorld(true);
+  const bb = new THREE.Box3().setFromObject(pieza);
+  pieza.position.sub(bb.getCenter(new THREE.Vector3()));
+  escena.add(pieza);
   estado.remove();
   reset();
   if (!sinMovimiento) { controles.autoRotate = true; bGirar.setAttribute('aria-pressed', 'true'); }

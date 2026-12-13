@@ -59,7 +59,8 @@ def main():
     if args.salida:
         DIST = Path(args.salida).resolve()
     textos = yaml.safe_load((SRC / "textos.yaml").read_text())
-    versiones = yaml.safe_load((SRC / "versiones.yaml").read_text())
+    versiones = [dict(r, modelo=_modelo(r["modelo"]))
+                 for r in yaml.safe_load((SRC / "versiones.yaml").read_text())]
     muestras = json.loads((SRC / "muestras.json").read_text())["muestras"]
     analisis = json.loads((SRC / "analisis.json").read_text())
 
@@ -90,7 +91,7 @@ def main():
         js = {k: t["sonido"][k] for k in ("reproducir", "pausar", "copiado")}
         js["meses"] = t["pie"]["meses"]
         js["formato_fecha"] = t["pie"]["formato_fecha"]
-        glb = f"modelo/silbato_aprox_v{vs[0]['modelo']}.glb"
+        glb = f"modelo/{vs[0]['modelo']['glb']}"
         visor_src = raiz + (glb.replace(".glb", ".b64.txt") if args.vista_previa else glb)
         html = plantilla.render(
             visor_src=visor_src,
@@ -102,13 +103,26 @@ def main():
         salida.write_text(html)
 
     if args.vista_previa:
-        glb = DIST / f"modelo/silbato_aprox_v{versiones[0]['modelo']}.glb"
+        glb = DIST / "modelo" / versiones[0]["modelo"]["glb"]
         glb.with_suffix(".b64.txt").write_text(base64.b64encode(glb.read_bytes()).decode())
         for f in (DIST / "modelo").glob("*"):
             if f.suffix in (".glb", ".stl"):
                 f.unlink()
     _changelog(versiones)
     print(f"dist/ generado, versión {versiones[0]['version']}")
+
+
+def _modelo(m):
+    """Normaliza la entrada 'modelo' de versiones.yaml.
+
+    Una versión vieja guarda solo el número ("0.3"): es una aproximación
+    paramétrica con nombres fijos. Una nueva guarda un diccionario con
+    version, tipo (clave de textos.modelo.tipos), glb y stl.
+    """
+    if isinstance(m, str):
+        return {"version": m, "tipo": "aprox",
+                "glb": f"silbato_aprox_v{m}.glb", "stl": f"silbato_aprox_v{m}.stl"}
+    return m
 
 
 def _marcar_html(t):

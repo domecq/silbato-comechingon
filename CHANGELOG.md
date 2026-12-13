@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.4.0 · 2026-12-13
+
+* Prueba con un modelo 3D más detallado y con color en la superficie (v0.4). Las aproximaciones v0.1 a v0.3 se conservan.
+* El visor muestra la pieza acostada, como en las fotografías laterales.
+
 ## 0.3.0 · 2026-12-12
 
 * Modelo 3D v0.3: se corrige un espejado de la vista frontal y la decoración sigue las figuras 1 y 2; el zigzag derecho de la cara frontal se cierra en un rombo con una pequeña línea interior.

@@ -118,7 +118,7 @@ dd{margin:0}
 /* modelo 3D */
 .modelo{background:var(--terciopelo);color:var(--terc-ink);padding:clamp(48px,7vw,96px) 0}
 .modelo-in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,64px);align-items:start}
-.visor{position:relative;aspect-ratio:1;max-height:78vh;width:100%;background:radial-gradient(circle at 50% 45%,#232843,#141726 70%);border-radius:2px;overflow:hidden}
+.visor{position:relative;aspect-ratio:4/3;max-height:78vh;width:100%;background:radial-gradient(circle at 50% 45%,#232843,#141726 70%);border-radius:2px;overflow:hidden}
 .visor canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:none}
 .visor canvas:active{cursor:grabbing}
 .estado{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:24px 24px 72px;text-align:center;font:14px var(--sans);color:var(--terc-suave)}

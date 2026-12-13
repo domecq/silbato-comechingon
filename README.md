@@ -58,3 +58,10 @@ versión; los anteriores quedan en el repositorio.
 
 Completar el campo `f0` de cada muestra en `src/muestras.json` con el texto a
 mostrar (por ejemplo `"1858,6 Hz · A#6 −6 cents"`) y regenerar.
+
+## Modelos externos
+
+Un GLB hecho con otra herramienta se prepara para el visor con
+`tools/preparar_modelo_web.py` (orientación, centrado, color y material, sin
+tocar la geometría). El original se guarda en `fuentes_modelo/`. El visor
+muestra la pieza acostada (boca a la izquierda), como en las figuras 2 a 5.

@@ -6,6 +6,21 @@
 # Los enlaces públicos (#audios, #muestra-N, audio/silbato_muestra_N.wav)
 # no cambian entre versiones; el museo los usa como referencia.
 
+- version: "0.4.0"
+  fecha: "2026-12-13"
+  modelo:
+    version: "0.4"
+    tipo: texturizado
+    glb: "silbato_texturizado_v0.4.glb"
+    stl: "silbato_texturizado_v0.4.stl"
+  cambios:
+    es:
+      - "Prueba con un modelo 3D más detallado y con color en la superficie (v0.4). Las aproximaciones v0.1 a v0.3 se conservan."
+      - "El visor muestra la pieza acostada, como en las fotografías laterales."
+    en:
+      - "Test with a more detailed 3D model with surface colour (v0.4). Approximations v0.1 to v0.3 are kept."
+      - "The viewer shows the piece lying down, as in the side photographs."
+
 - version: "0.3.0"
   fecha: "2026-12-12"
   modelo: "0.3"
