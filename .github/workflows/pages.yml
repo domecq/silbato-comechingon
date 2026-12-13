@@ -1,6 +1,6 @@
 # Genera el sitio con tools/build.py y lo publica en GitHub Pages
 # en cada push a main.
-name: Publicar sitio
+name: Publicar sitio silbato
 
 on:
   push:
