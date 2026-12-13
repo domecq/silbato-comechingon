@@ -26,7 +26,13 @@ python3 tools/build.py
 python3 -m http.server --directory dist   # vista previa en http://localhost:8000
 ```
 
-## Publicar en un dominio propio
+## Publicación (GitHub Pages)
+
+El workflow `.github/workflows/pages.yml` genera `dist/` y lo publica en cada
+push a `main`. Con el dominio propio configurado en el repositorio
+`domecq.github.io`, este sitio queda en `nicolasperalta.ar/silbato-comechingon/`.
+
+## Publicar en otro hosting
 
 Cualquiera de estas opciones sirve el contenido de `dist/`:
 
