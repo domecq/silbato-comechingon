@@ -6,6 +6,20 @@
 # Los enlaces públicos (#audios, #muestra-N, audio/silbato_muestra_N.wav)
 # no cambian entre versiones; el museo los usa como referencia.
 
+- version: "0.5.2"
+  fecha: "2026-12-13"
+  modelo:
+    version: "0.4"
+    tipo: texturizado
+    descargable: false
+    glb: "silbato_texturizado_v0.4.glb"
+    stl: "silbato_texturizado_v0.4.stl"
+  cambios:
+    es:
+      - "Contacto del autor para solicitar el modelo 3D."
+    en:
+      - "Author contact for requesting the 3D model."
+
 - version: "0.5.1"
   fecha: "2026-12-13"
   modelo:

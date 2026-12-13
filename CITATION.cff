@@ -5,7 +5,8 @@ type: dataset
 authors:
   - family-names: Peralta
     given-names: Nicolás Ernesto
-version: 0.5.1
+    email: nperalta@gmail.com
+version: 0.5.2
 date-released: 2026-12-13
 repository-code: "https://github.com/domecq/silbato-comechingon"
 license: MIT

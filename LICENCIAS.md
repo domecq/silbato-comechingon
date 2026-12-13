@@ -8,7 +8,7 @@ Este repositorio reúne código y contenido con licencias distintas.
 | Grabaciones del silbato | `static/audio/` | Creative Commons Atribución 4.0 Internacional (CC BY 4.0) |
 | Fotografías de la pieza | `static/assets/img/` | Creative Commons Atribución 4.0 Internacional (CC BY 4.0) |
 | Textos del sitio | `src/textos.yaml`, `src/muestras.json` | Creative Commons Atribución 4.0 Internacional (CC BY 4.0) |
-| Modelos 3D | `static/modelo/` | Todos los derechos reservados. Se muestran en el visor del sitio; no se ofrecen para descarga. Para fines de investigación, pueden solicitarse al autor. |
+| Modelos 3D | `static/modelo/` | Todos los derechos reservados. Se muestran en el visor del sitio; no se ofrecen para descarga. Para fines de investigación, pueden solicitarse al autor (nperalta@gmail.com). |
 
 Texto de la licencia CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.es
 

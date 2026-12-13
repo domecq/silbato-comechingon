@@ -155,7 +155,7 @@
         <a href="{{ raiz }}modelo/{{ v.modelo.stl }}" download>{{ t.modelo.stl }}</a>
       </p>
       {% else %}
-      <p class="nota-modelo">{{ t.modelo.solicitar }}</p>
+      <p class="nota-modelo">{{ t.modelo.solicitar }} <a href="mailto:{{ contacto }}">{{ contacto }}</a></p>
       {% endif %}
     </div>
   </div>

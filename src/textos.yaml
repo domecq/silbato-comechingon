@@ -95,7 +95,7 @@ es:
           - "Las aproximaciones paramétricas anteriores (versiones 0.1 a 0.3) se conservan en el repositorio del sitio."
     proxima: "Para una próxima versión se prevé un relevamiento fotogramétrico completo de la pieza, que permita un modelo métrico del exterior apto como base para réplicas."
     descargas: "Descargar el modelo"
-    solicitar: "Por ahora el modelo no se ofrece para descarga. Para fines de investigación puede solicitarse al autor."
+    solicitar: "Por ahora el modelo no se ofrece para descarga. Para fines de investigación puede solicitarse al autor:"
     glb: "GLB, para visores y web"
     stl: "STL, para impresión 3D"
   creditos:
@@ -212,7 +212,7 @@ en:
           - "The earlier parametric approximations (versions 0.1 to 0.3) are kept in the site repository."
     proxima: "A full photogrammetric survey of the piece is planned for a later version, to obtain a metric model of the exterior suitable as a basis for replicas."
     descargas: "Download the model"
-    solicitar: "The model is not available for download for now. For research purposes it can be requested from the author."
+    solicitar: "The model is not available for download for now. For research purposes it can be requested from the author:"
     glb: "GLB, for viewers and the web"
     stl: "STL, for 3D printing"
   creditos:

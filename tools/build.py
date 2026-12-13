@@ -24,6 +24,7 @@ import yaml
 from jinja2 import Environment, FileSystemLoader, StrictUndefined
 
 RAIZ = Path(__file__).resolve().parent.parent
+CONTACTO = "nperalta@gmail.com"  # contacto público del autor
 SRC, STATIC, DIST = RAIZ / "src", RAIZ / "static", RAIZ / "dist"
 
 # idioma -> (carpeta de salida, prefijo relativo a la raíz, ruta al otro idioma)
@@ -94,7 +95,7 @@ def main():
         glb = f"modelo/{vs[0]['modelo']['glb']}"
         visor_src = raiz + (glb.replace(".glb", ".b64.txt") if args.vista_previa else glb)
         html = plantilla.render(
-            visor_src=visor_src,
+            visor_src=visor_src, contacto=CONTACTO,
             t=_marcar_html(t), v=vs[0], versiones=vs, muestras=muestras,
             raiz=raiz, otra_ruta=otra,
             ondas_json=_json_seguro(ondas), textos_js=_json_seguro(js))

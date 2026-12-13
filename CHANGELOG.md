@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.5.2 · 2026-12-13
+
+* Contacto del autor para solicitar el modelo 3D.
+
 ## 0.5.1 · 2026-12-13
 
 * Licencias: grabaciones, fotografías y textos con CC BY 4.0; código con MIT; modelo 3D con todos los derechos reservados.
