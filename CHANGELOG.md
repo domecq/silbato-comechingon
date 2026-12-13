@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.5.0 · 2026-12-13
+
+* Nueva tipografía: Alegreya y Alegreya Sans, de Juan Pablo del Peral (Huerta Tipográfica, Argentina).
+
 ## 0.4.1 · 2026-12-13
 
 * Se documenta el modelo 3D v0.4: elaborado con Astra 6.3, con la decoración reconstruida sobre las fotografías.

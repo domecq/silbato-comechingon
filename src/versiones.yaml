@@ -6,6 +6,19 @@
 # Los enlaces públicos (#audios, #muestra-N, audio/silbato_muestra_N.wav)
 # no cambian entre versiones; el museo los usa como referencia.
 
+- version: "0.5.0"
+  fecha: "2026-12-13"
+  modelo:
+    version: "0.4"
+    tipo: texturizado
+    glb: "silbato_texturizado_v0.4.glb"
+    stl: "silbato_texturizado_v0.4.stl"
+  cambios:
+    es:
+      - "Nueva tipografía: Alegreya y Alegreya Sans, de Juan Pablo del Peral (Huerta Tipográfica, Argentina)."
+    en:
+      - "New typography: Alegreya and Alegreya Sans, by Juan Pablo del Peral (Huerta Tipográfica, Argentina)."
+
 - version: "0.4.1"
   fecha: "2026-12-13"
   modelo:
