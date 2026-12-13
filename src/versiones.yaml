@@ -6,6 +6,19 @@
 # Los enlaces públicos (#audios, #muestra-N, audio/silbato_muestra_N.wav)
 # no cambian entre versiones; el museo los usa como referencia.
 
+- version: "0.4.1"
+  fecha: "2026-12-13"
+  modelo:
+    version: "0.4"
+    tipo: texturizado
+    glb: "silbato_texturizado_v0.4.glb"
+    stl: "silbato_texturizado_v0.4.stl"
+  cambios:
+    es:
+      - "Se documenta el modelo 3D v0.4: elaborado con Astra 6.3, con la decoración reconstruida sobre las fotografías."
+    en:
+      - "3D model v0.4 is documented: made in Astra 6.3, with the decoration reconstructed over the photographs."
+
 - version: "0.4.0"
   fecha: "2026-12-13"
   modelo:

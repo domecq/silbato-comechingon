@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.4.1 · 2026-12-13
+
+* Se documenta el modelo 3D v0.4: elaborado con Astra 6.3, con la decoración reconstruida sobre las fotografías.
+
 ## 0.4.0 · 2026-12-13
 
 * Prueba con un modelo 3D más detallado y con color en la superficie (v0.4). Las aproximaciones v0.1 a v0.3 se conservan.

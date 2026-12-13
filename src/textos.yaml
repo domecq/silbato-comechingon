@@ -86,12 +86,12 @@ es:
           - "La cavidad interior y el grosor de las paredes son hipotéticos. La decoración incisa está ubicada como esquema, no como copia fiel."
           - "No se sabe aún si el orificio frontal comunica con la cavidad; en esta versión se lo representa abierto."
       texturizado:
-        etiqueta: "Versión {v} · prueba texturizada"
+        etiqueta: "Versión {v} · reconstrucción"
         aviso_titulo: "Sobre este modelo"
         aviso:
-          - "Es una versión de prueba, más detallada que las aproximaciones anteriores y con color aplicado sobre la superficie."
-          - "Medidas del modelo: 57 × 33 × 30 mm. Las publicadas para la pieza son 55 × 30 mm."
-          - "El método con que se elaboró se documentará en la próxima versión de esta página."
+          - "Modelo elaborado por Nicolás Ernesto Peralta con Astra 6.3, con las fotografías de la pieza como referencia."
+          - "La decoración incisa se reconstruyó marcando sobre las fotografías el recorrido de los zigzags del frente, el dorso y los costados, y ajustándolo hasta que coincidiera con ellas."
+          - "Es una reconstrucción, no un registro métrico: el modelo mide 57 × 33 × 30 mm y las medidas publicadas de la pieza son 55 × 30 mm."
           - "Las aproximaciones paramétricas anteriores (versiones 0.1 a 0.3) se conservan en el repositorio del sitio."
     proxima: "Para una próxima versión se prevé un relevamiento fotogramétrico completo de la pieza, que permita un modelo métrico del exterior apto como base para réplicas."
     descargas: "Descargar el modelo"
@@ -104,7 +104,7 @@ es:
       - ["Interpretación", "Alberto Cubria, curador y cofundador del museo"]
       - ["Grabación, selección y procesamiento", "Nicolás Ernesto Peralta"]
       - ["Fotografías", "Nicolás Ernesto Peralta"]
-      - ["Modelo 3D", "Reconstrucción paramétrica a partir de las fotografías, Nicolás Ernesto Peralta"]
+      - ["Modelo 3D", "Nicolás Ernesto Peralta, con Astra 6.3"]
       - ["Investigación", "«Tras los sonidos de las Sierras Centrales de Argentina», UNTREF virtual"]
     citar_titulo: "Cómo citar esta página"
     citar: "Peralta, N. E. (2026). <i>Silbato comechingón de San Lorenzo: sonido, fotografías y modelo 3D</i> (Versión {v}) [Sitio web]. Recuperado el <span data-hoy></span> de <span data-url></span>"
@@ -201,12 +201,12 @@ en:
           - "The inner cavity and wall thickness are hypothetical. The incised decoration is placed schematically, not copied faithfully."
           - "It is not yet known whether the front hole opens into the cavity; this version shows it open."
       texturizado:
-        etiqueta: "Version {v} · textured test"
+        etiqueta: "Version {v} · reconstruction"
         aviso_titulo: "About this model"
         aviso:
-          - "This is a test version, more detailed than the earlier approximations and with colour applied to the surface."
-          - "Model size: 57 × 33 × 30 mm. The published size of the piece is 55 × 30 mm."
-          - "The method used to make it will be documented in the next version of this page."
+          - "Model made by Nicolás Ernesto Peralta in Astra 6.3, using the photographs of the piece as reference."
+          - "The incised decoration was reconstructed by tracing the path of the zigzags on the front, back and sides over the photographs, and adjusting it until it matched them."
+          - "It is a reconstruction, not a metric record: the model measures 57 × 33 × 30 mm and the published size of the piece is 55 × 30 mm."
           - "The earlier parametric approximations (versions 0.1 to 0.3) are kept in the site repository."
     proxima: "A full photogrammetric survey of the piece is planned for a later version, to obtain a metric model of the exterior suitable as a basis for replicas."
     descargas: "Download the model"
@@ -219,7 +219,7 @@ en:
       - ["Performance", "Alberto Cubria, curator and cofounder of the museum"]
       - ["Recording, selection and processing", "Nicolás Ernesto Peralta"]
       - ["Photographs", "Nicolás Ernesto Peralta"]
-      - ["3D model", "Parametric reconstruction from the photographs, Nicolás Ernesto Peralta"]
+      - ["3D model", "Nicolás Ernesto Peralta, in Astra 6.3"]
       - ["Research", "“Tras los sonidos de las Sierras Centrales de Argentina”, UNTREF virtual"]
     citar_titulo: "How to cite this page"
     citar: "Peralta, N. E. (2026). <i>Silbato comechingón de San Lorenzo: sonido, fotografías y modelo 3D</i> (Version {v}) [Website]. Retrieved <span data-hoy></span>, from <span data-url></span>"
