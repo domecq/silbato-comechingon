@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.5.1 · 2026-12-13
+
+* Licencias: grabaciones, fotografías y textos con CC BY 4.0; código con MIT; modelo 3D con todos los derechos reservados.
+* El modelo 3D deja de ofrecerse para descarga; puede solicitarse al autor para fines de investigación.
+
 ## 0.5.0 · 2026-12-13
 
 * Nueva tipografía: Alegreya y Alegreya Sans, de Juan Pablo del Peral (Huerta Tipográfica, Argentina).

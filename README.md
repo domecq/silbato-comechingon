@@ -15,7 +15,7 @@ src/analisis.json       duración, formato y forma de onda (generado)
 static/                 css, js, fuentes, imágenes, audio y modelo
 tools/build.py          genera dist/
 tools/analizar_muestras.py   genera src/analisis.json desde los AIFF
-tools/modelo_v0_1.py    genera el modelo 3D v0.1 (GLB y STL)
+tools/modelo_v0_1.py    genera el modelo 3D v0.1 (GLB; el STL queda fuera del repo)
 ```
 
 ## Generar el sitio
@@ -69,5 +69,6 @@ mostrar (por ejemplo `"1858,6 Hz · A#6 −6 cents"`) y regenerar.
 
 Un GLB hecho con otra herramienta se prepara para el visor con
 `tools/preparar_modelo_web.py` (orientación, centrado, color y material, sin
-tocar la geometría). El original se guarda en `fuentes_modelo/`. El visor
+tocar la geometría). Los archivos originales y los STL no se guardan en el
+repositorio (modelo con derechos reservados; ver LICENCIAS.md). El visor
 muestra la pieza acostada (boca a la izquierda), como en las figuras 2 a 5.

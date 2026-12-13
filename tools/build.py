@@ -117,12 +117,13 @@ def _modelo(m):
 
     Una versión vieja guarda solo el número ("0.3"): es una aproximación
     paramétrica con nombres fijos. Una nueva guarda un diccionario con
-    version, tipo (clave de textos.modelo.tipos), glb y stl.
+    version, tipo (clave de textos.modelo.tipos), glb, stl y, opcional,
+    descargable (false oculta las descargas y muestra textos.modelo.solicitar).
     """
     if isinstance(m, str):
-        return {"version": m, "tipo": "aprox",
+        return {"version": m, "tipo": "aprox", "descargable": True,
                 "glb": f"silbato_aprox_v{m}.glb", "stl": f"silbato_aprox_v{m}.stl"}
-    return m
+    return {"descargable": True, **m}
 
 
 def _marcar_html(t):

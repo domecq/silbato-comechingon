@@ -148,11 +148,15 @@
       <h3>{{ tm.aviso_titulo }}</h3>
       <ul>{% for p in tm.aviso %}<li>{{ p }}</li>{% endfor %}</ul>
       <p>{{ t.modelo.proxima }}</p>
+      {% if v.modelo.descargable %}
       <h3>{{ t.modelo.descargas }}</h3>
       <p class="descargas">
         <a href="{{ raiz }}modelo/{{ v.modelo.glb }}" download>{{ t.modelo.glb }}</a>
         <a href="{{ raiz }}modelo/{{ v.modelo.stl }}" download>{{ t.modelo.stl }}</a>
       </p>
+      {% else %}
+      <p class="nota-modelo">{{ t.modelo.solicitar }}</p>
+      {% endif %}
     </div>
   </div>
 </section>

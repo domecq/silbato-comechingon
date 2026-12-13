@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Si usás este sitio, sus grabaciones o su código, citalo así."
+title: "Silbato comechingón de San Lorenzo: sonido, fotografías y modelo 3D"
+type: dataset
+authors:
+  - family-names: Peralta
+    given-names: Nicolás Ernesto
+version: 0.5.1
+date-released: 2026-12-13
+repository-code: "https://github.com/domecq/silbato-comechingon"
+license: MIT
+keywords:
+  - arqueomusicología
+  - silbato
+  - aerófono
+  - comechingones
+  - Sierras Centrales
+  - Traslasierra
+abstract: >-
+  Grabaciones, fotografías y modelo 3D de un silbato cerámico atribuido a los
+  comechingones, conservado en el Museo Comechingón de Cañada Larga
+  (Traslasierra, Córdoba, Argentina). El código del sitio se publica con
+  licencia MIT; las grabaciones y fotografías, con licencia CC BY 4.0
+  (ver LICENCIAS.md).

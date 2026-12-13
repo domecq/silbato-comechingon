@@ -6,6 +6,22 @@
 # Los enlaces públicos (#audios, #muestra-N, audio/silbato_muestra_N.wav)
 # no cambian entre versiones; el museo los usa como referencia.
 
+- version: "0.5.1"
+  fecha: "2026-12-13"
+  modelo:
+    version: "0.4"
+    tipo: texturizado
+    descargable: false
+    glb: "silbato_texturizado_v0.4.glb"
+    stl: "silbato_texturizado_v0.4.stl"
+  cambios:
+    es:
+      - "Licencias: grabaciones, fotografías y textos con CC BY 4.0; código con MIT; modelo 3D con todos los derechos reservados."
+      - "El modelo 3D deja de ofrecerse para descarga; puede solicitarse al autor para fines de investigación."
+    en:
+      - "Licences: recordings, photographs and texts under CC BY 4.0; code under MIT; 3D model all rights reserved."
+      - "The 3D model is no longer offered for download; it can be requested from the author for research purposes."
+
 - version: "0.5.0"
   fecha: "2026-12-13"
   modelo:
