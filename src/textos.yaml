@@ -61,7 +61,7 @@ es:
     col_duracion: "Duración (s)"
     col_niveles: "Niveles estables (Hz)"
     col_rango: "Rango con sonido, percentiles 1 a 99 (Hz)"
-    fuente: "Fuente: elaboración propia. Cada muestra enlaza, en la sección Sonido, a su espectrograma y a su espectro promedio."
+    fuente: "Entre paréntesis, la nota temperada más cercana (La4 = 440 Hz) y su desvío en cents. Fuente: elaboración propia. Cada muestra enlaza, en la sección Sonido, a su espectrograma y a su espectro promedio."
     hallazgos_titulo: "Hallazgos"
     hallazgos_html:
       - "<b>No es un instrumento de una sola nota.</b> Las alturas estables van de 1.442,7 Hz (muestra 5) a 2.188,3 Hz (muestra 4), unos 720 cents, cerca de una quinta. Con los glissandos de la muestra 7, que bajan hasta unos 1.190 Hz, el rango se acerca a la octava."
@@ -201,7 +201,7 @@ en:
     col_duracion: "Duration (s)"
     col_niveles: "Stable levels (Hz)"
     col_rango: "Sounding range, 1st to 99th percentile (Hz)"
-    fuente: "Source: author's analysis. In the Sound section, each sample links to its spectrogram and average spectrum."
+    fuente: "In brackets, the nearest equal tempered note (A4 = 440 Hz) and its deviation in cents. Source: author's analysis. In the Sound section, each sample links to its spectrogram and average spectrum."
     hallazgos_titulo: "Findings"
     hallazgos_html:
       - "<b>Not a single note instrument.</b> Stable pitches range from 1,442.7 Hz (sample 5) to 2,188.3 Hz (sample 4), about 720 cents, close to a fifth. Including the glissandi in sample 7, which fall to about 1,190 Hz, the range approaches an octave."

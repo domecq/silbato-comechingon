@@ -6,6 +6,20 @@
 # Los enlaces públicos (#audios, #muestra-N, audio/silbato_muestra_N.wav)
 # no cambian entre versiones; el museo los usa como referencia.
 
+- version: "0.6.2"
+  fecha: "2026-12-15"
+  modelo:
+    version: "0.4"
+    tipo: texturizado
+    descargable: false
+    glb: "silbato_texturizado_v0.4.glb"
+    stl: "silbato_texturizado_v0.4.stl"
+  cambios:
+    es:
+      - "Tabla de niveles por muestra: cada nivel indica la nota temperada más cercana y su desvío en cents."
+    en:
+      - "Pitch levels table: each level shows the nearest equal tempered note and its deviation in cents."
+
 - version: "0.6.1"
   fecha: "2026-12-15"
   modelo:

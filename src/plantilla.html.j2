@@ -127,7 +127,7 @@
       <thead><tr><th scope="col">{{ t.analisis.col_muestra }}</th><th scope="col">{{ t.analisis.col_duracion }}</th><th scope="col">{{ t.analisis.col_niveles }}</th><th scope="col">{{ t.analisis.col_rango }}</th></tr></thead>
       <tbody>
       {% for m in muestras if m.espectral %}
-        <tr><th scope="row"><a href="#muestra-{{ m.id }}">{{ m.titulo[t.lang] }}</a></th><td>{{ m.espectral.duracion_s|num(t.lang, 2) }}</td><td>{% for f in m.espectral.niveles_hz %}{{ f|num(t.lang, 1) }}{% if not loop.last %}{{ t.analisis.sep_niveles }}{% endif %}{% endfor %}</td><td>{{ m.espectral.rango_hz[0]|num(t.lang) }}{{ t.analisis.a }}{{ m.espectral.rango_hz[1]|num(t.lang) }}</td></tr>
+        <tr><th scope="row"><a href="#muestra-{{ m.id }}">{{ m.titulo[t.lang] }}</a></th><td>{{ m.espectral.duracion_s|num(t.lang, 2) }}</td><td>{% for f in m.espectral.niveles_hz %}{{ f|num(t.lang, 1) }} ({{ f|nota(t.lang) }}){% if not loop.last %}{{ t.analisis.sep_niveles }}{% endif %}{% endfor %}</td><td>{{ m.espectral.rango_hz[0]|num(t.lang) }}{{ t.analisis.a }}{{ m.espectral.rango_hz[1]|num(t.lang) }}</td></tr>
       {% endfor %}
       </tbody>
     </table></div>

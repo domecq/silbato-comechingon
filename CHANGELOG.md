@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 0.6.2 · 2026-12-15
+
+* Tabla de niveles por muestra: cada nivel indica la nota temperada más cercana y su desvío en cents.
+
 ## 0.6.1 · 2026-12-15
 
 * Histograma de alturas: cada zona destacada indica la nota temperada más cercana y su desvío en cents.

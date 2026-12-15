@@ -89,6 +89,7 @@ def main():
     env = Environment(loader=FileSystemLoader(SRC), autoescape=True,
                       undefined=StrictUndefined, trim_blocks=True, lstrip_blocks=True)
     env.filters["num"] = num
+    env.filters["nota"] = nota
     plantilla = env.get_template("plantilla.html.j2")
 
     for lang, (carpeta, raiz, otra) in IDIOMAS.items():
@@ -124,6 +125,20 @@ def num(x, lang, dec=0):
     if lang == "es":
         txt = txt.replace(",", "\x00").replace(".", ",").replace("\x00", ".")
     return txt
+
+
+NOTAS = {"es": ["Do", "Do#", "Re", "Re#", "Mi", "Fa", "Fa#", "Sol", "Sol#", "La", "La#", "Si"],
+         "en": ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"]}
+
+
+def nota(f, lang):
+    """Nota temperada más cercana (La4 = 440 Hz) y desvío en cents: La6 \u221230."""
+    import math
+    midi = 69 + 12 * math.log2(f / 440)
+    n = round(midi)
+    c = round((midi - n) * 100)
+    signo = "+" if c > 0 else ("\u2212" if c < 0 else "\u00b1")
+    return f"{NOTAS[lang][n % 12]}{n // 12 - 1} {signo}{abs(c)}"
 
 
 def _modelo(m):
