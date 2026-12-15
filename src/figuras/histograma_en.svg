@@ -1,0 +1,130 @@
+<svg class="hist" viewBox="0 0 960 380" role="img" aria-labelledby="hist-t-en">
+<title id="hist-t-en">Histogram of time spent on stable pitches across the seven samples</title>
+<line class="grilla" x1="48" x2="944" y1="263.4" y2="263.4"/>
+<text class="eje" x="40" y="267.4" text-anchor="end">0.5</text>
+<line class="grilla" x1="48" x2="944" y1="190.7" y2="190.7"/>
+<text class="eje" x="40" y="194.7" text-anchor="end">1.0</text>
+<line class="grilla" x1="48" x2="944" y1="118.1" y2="118.1"/>
+<text class="eje" x="40" y="122.1" text-anchor="end">1.5</text>
+<text class="eje" x="40" y="340.0" text-anchor="end">0</text>
+<line class="marca-eje" x1="101.4" x2="101.4" y1="336" y2="341"/>
+<text class="eje" x="101.4" y="356" text-anchor="middle">1,200</text>
+<line class="marca-eje" x1="294.6" x2="294.6" y1="336" y2="341"/>
+<text class="eje" x="294.6" y="356" text-anchor="middle">1,400</text>
+<line class="marca-eje" x1="462.0" x2="462.0" y1="336" y2="341"/>
+<text class="eje" x="462.0" y="356" text-anchor="middle">1,600</text>
+<line class="marca-eje" x1="609.7" x2="609.7" y1="336" y2="341"/>
+<text class="eje" x="609.7" y="356" text-anchor="middle">1,800</text>
+<line class="marca-eje" x1="741.8" x2="741.8" y1="336" y2="341"/>
+<text class="eje" x="741.8" y="356" text-anchor="middle">2,000</text>
+<line class="marca-eje" x1="861.3" x2="861.3" y1="336" y2="341"/>
+<text class="eje" x="861.3" y="356" text-anchor="middle">2,200</text>
+<text class="eje" x="496.0" y="376" text-anchor="middle">Frequency (Hz, log scale)</text>
+<text class="eje" x="8" y="48">seconds</text>
+<path class="barra-h" d="M140.78,336 V331.25 Q140.78,329.25 142.78,329.25 H144.02 Q146.02,329.25 146.02,331.25 V336"><title>1,237 to 1,245 Hz: 0.05 s</title></path>
+<path class="barra-h" d="M148.02,336 V332.94 Q148.02,330.94 150.02,330.94 H151.26 Q153.26,330.94 153.26,332.94 V336"><title>1,245 to 1,252 Hz: 0.03 s</title></path>
+<path class="barra-h" d="M162.50,336 V334.63 Q162.50,332.63 164.50,332.63 H165.75 Q167.75,332.63 167.75,334.63 V336"><title>1,259 to 1,266 Hz: 0.02 s</title></path>
+<path class="barra-h" d="M176.99,336 V332.94 Q176.99,330.94 178.99,330.94 H180.23 Q182.23,330.94 182.23,332.94 V336"><title>1,274 to 1,281 Hz: 0.03 s</title></path>
+<path class="barra-h" d="M198.71,336 V336.31 Q198.71,334.31 200.71,334.31 H201.96 Q203.96,334.31 203.96,336.31 V336"><title>1,296 to 1,303 Hz: 0.01 s</title></path>
+<path class="barra-h" d="M205.96,336 V334.63 Q205.96,332.63 207.96,332.63 H209.20 Q211.20,332.63 211.20,334.63 V336"><title>1,303 to 1,311 Hz: 0.02 s</title></path>
+<path class="barra-h" d="M213.20,336 V336.31 Q213.20,334.31 215.20,334.31 H216.44 Q218.44,334.31 218.44,336.31 V336"><title>1,311 to 1,319 Hz: 0.01 s</title></path>
+<path class="barra-h" d="M220.44,336 V331.25 Q220.44,329.25 222.44,329.25 H223.68 Q225.68,329.25 225.68,331.25 V336"><title>1,319 to 1,326 Hz: 0.05 s</title></path>
+<path class="barra-h" d="M227.68,336 V336.31 Q227.68,334.31 229.68,334.31 H230.92 Q232.92,334.31 232.92,336.31 V336"><title>1,326 to 1,334 Hz: 0.01 s</title></path>
+<path class="barra-h" d="M234.92,336 V336.31 Q234.92,334.31 236.92,334.31 H238.17 Q240.17,334.31 240.17,336.31 V336"><title>1,334 to 1,342 Hz: 0.01 s</title></path>
+<path class="barra-h" d="M249.41,336 V336.31 Q249.41,334.31 251.41,334.31 H252.65 Q254.65,334.31 254.65,336.31 V336"><title>1,349 to 1,357 Hz: 0.01 s</title></path>
+<path class="barra-h" d="M278.37,336 V336.31 Q278.37,334.31 280.37,334.31 H281.62 Q283.62,334.31 283.62,336.31 V336"><title>1,381 to 1,389 Hz: 0.01 s</title></path>
+<path class="barra-h" d="M285.62,336 V327.88 Q285.62,325.88 287.62,325.88 H288.86 Q290.86,325.88 290.86,327.88 V336"><title>1,389 to 1,397 Hz: 0.07 s</title></path>
+<path class="barra-h" d="M300.10,336 V334.63 Q300.10,332.63 302.10,332.63 H303.34 Q305.34,332.63 305.34,334.63 V336"><title>1,405 to 1,413 Hz: 0.02 s</title></path>
+<path class="barra-h" d="M307.34,336 V331.25 Q307.34,329.25 309.34,329.25 H310.58 Q312.58,329.25 312.58,331.25 V336"><title>1,413 to 1,421 Hz: 0.05 s</title></path>
+<path class="barra-h" d="M314.58,336 V321.13 Q314.58,319.13 316.58,319.13 H317.83 Q319.83,319.13 319.83,321.13 V336"><title>1,421 to 1,430 Hz: 0.12 s</title></path>
+<path class="barra-h" d="M321.83,336 V322.82 Q321.83,320.82 323.83,320.82 H325.07 Q327.07,320.82 327.07,322.82 V336"><title>1,430 to 1,438 Hz: 0.10 s</title></path>
+<path class="barra-h" d="M329.07,336 V268.85 Q329.07,266.85 331.07,266.85 H332.31 Q334.31,266.85 334.31,268.85 V336"><title>1,438 to 1,446 Hz: 0.48 s</title></path>
+<path class="barra-h" d="M336.31,336 V319.45 Q336.31,317.45 338.31,317.45 H339.55 Q341.55,317.45 341.55,319.45 V336"><title>1,446 to 1,455 Hz: 0.13 s</title></path>
+<path class="barra-h" d="M343.55,336 V285.72 Q343.55,283.72 345.55,283.72 H346.79 Q348.79,283.72 348.79,285.72 V336"><title>1,455 to 1,463 Hz: 0.36 s</title></path>
+<path class="barra-h" d="M350.79,336 V336.31 Q350.79,334.31 352.79,334.31 H354.04 Q356.04,334.31 356.04,336.31 V336"><title>1,463 to 1,471 Hz: 0.01 s</title></path>
+<path class="barra-h" d="M358.04,336 V322.82 Q358.04,320.82 360.04,320.82 H361.28 Q363.28,320.82 363.28,322.82 V336"><title>1,471 to 1,480 Hz: 0.10 s</title></path>
+<path class="barra-h" d="M365.28,336 V331.25 Q365.28,329.25 367.28,329.25 H368.52 Q370.52,329.25 370.52,331.25 V336"><title>1,480 to 1,489 Hz: 0.05 s</title></path>
+<path class="barra-h" d="M372.52,336 V324.51 Q372.52,322.51 374.52,322.51 H375.76 Q377.76,322.51 377.76,324.51 V336"><title>1,489 to 1,497 Hz: 0.09 s</title></path>
+<path class="barra-h" d="M379.76,336 V324.51 Q379.76,322.51 381.76,322.51 H383.00 Q385.00,322.51 385.00,324.51 V336"><title>1,497 to 1,506 Hz: 0.09 s</title></path>
+<path class="barra-h" d="M387.00,336 V326.19 Q387.00,324.19 389.00,324.19 H390.25 Q392.25,324.19 392.25,326.19 V336"><title>1,506 to 1,515 Hz: 0.08 s</title></path>
+<path class="barra-h" d="M394.25,336 V332.94 Q394.25,330.94 396.25,330.94 H397.49 Q399.49,330.94 399.49,332.94 V336"><title>1,515 to 1,523 Hz: 0.03 s</title></path>
+<path class="barra-h" d="M401.49,336 V316.08 Q401.49,314.08 403.49,314.08 H404.73 Q406.73,314.08 406.73,316.08 V336"><title>1,523 to 1,532 Hz: 0.15 s</title></path>
+<path class="barra-h" d="M408.73,336 V324.51 Q408.73,322.51 410.73,322.51 H411.97 Q413.97,322.51 413.97,324.51 V336"><title>1,532 to 1,541 Hz: 0.09 s</title></path>
+<path class="barra-h" d="M415.97,336 V317.76 Q415.97,315.76 417.97,315.76 H419.21 Q421.21,315.76 421.21,317.76 V336"><title>1,541 to 1,550 Hz: 0.14 s</title></path>
+<path class="barra-h" d="M423.21,336 V316.08 Q423.21,314.08 425.21,314.08 H426.46 Q428.46,314.08 428.46,316.08 V336"><title>1,550 to 1,559 Hz: 0.15 s</title></path>
+<path class="barra-h" d="M430.46,336 V326.19 Q430.46,324.19 432.46,324.19 H433.70 Q435.70,324.19 435.70,326.19 V336"><title>1,559 to 1,568 Hz: 0.08 s</title></path>
+<path class="barra-h" d="M437.70,336 V316.08 Q437.70,314.08 439.70,314.08 H440.94 Q442.94,314.08 442.94,316.08 V336"><title>1,568 to 1,577 Hz: 0.15 s</title></path>
+<path class="barra-h" d="M444.94,336 V311.02 Q444.94,309.02 446.94,309.02 H448.18 Q450.18,309.02 450.18,311.02 V336"><title>1,577 to 1,586 Hz: 0.19 s</title></path>
+<path class="barra-h" d="M452.18,336 V300.90 Q452.18,298.90 454.18,298.90 H455.42 Q457.42,298.90 457.42,300.90 V336"><title>1,586 to 1,595 Hz: 0.26 s</title></path>
+<path class="barra-h" d="M459.42,336 V314.39 Q459.42,312.39 461.42,312.39 H462.67 Q464.67,312.39 464.67,314.39 V336"><title>1,595 to 1,605 Hz: 0.16 s</title></path>
+<path class="barra-h" d="M466.67,336 V280.66 Q466.67,278.66 468.67,278.66 H469.91 Q471.91,278.66 471.91,280.66 V336"><title>1,605 to 1,614 Hz: 0.39 s</title></path>
+<path class="barra-h" d="M473.91,336 V289.09 Q473.91,287.09 475.91,287.09 H477.15 Q479.15,287.09 479.15,289.09 V336"><title>1,614 to 1,623 Hz: 0.34 s</title></path>
+<path class="barra-h" d="M481.15,336 V295.84 Q481.15,293.84 483.15,293.84 H484.39 Q486.39,293.84 486.39,295.84 V336"><title>1,623 to 1,633 Hz: 0.29 s</title></path>
+<path class="barra-h" d="M488.39,336 V326.19 Q488.39,324.19 490.39,324.19 H491.63 Q493.63,324.19 493.63,326.19 V336"><title>1,633 to 1,642 Hz: 0.08 s</title></path>
+<path class="barra-h" d="M495.63,336 V290.78 Q495.63,288.78 497.63,288.78 H498.88 Q500.88,288.78 500.88,290.78 V336"><title>1,642 to 1,652 Hz: 0.33 s</title></path>
+<path class="barra-h" d="M502.88,336 V332.94 Q502.88,330.94 504.88,330.94 H506.12 Q508.12,330.94 508.12,332.94 V336"><title>1,652 to 1,661 Hz: 0.03 s</title></path>
+<path class="barra-h" d="M510.12,336 V226.69 Q510.12,224.69 512.12,224.69 H513.36 Q515.36,224.69 515.36,226.69 V336"><title>1,661 to 1,671 Hz: 0.77 s</title></path>
+<path class="barra-h" d="M517.36,336 V182.84 Q517.36,180.84 519.36,180.84 H520.60 Q522.60,180.84 522.60,182.84 V336"><title>1,671 to 1,681 Hz: 1.07 s</title></path>
+<path class="barra-h" d="M524.60,336 V299.21 Q524.60,297.21 526.60,297.21 H527.84 Q529.84,297.21 529.84,299.21 V336"><title>1,681 to 1,690 Hz: 0.27 s</title></path>
+<path class="barra-h" d="M531.84,336 V241.87 Q531.84,239.87 533.84,239.87 H535.09 Q537.09,239.87 537.09,241.87 V336"><title>1,690 to 1,700 Hz: 0.66 s</title></path>
+<path class="barra-h" d="M539.09,336 V231.75 Q539.09,229.75 541.09,229.75 H542.33 Q544.33,229.75 544.33,231.75 V336"><title>1,700 to 1,710 Hz: 0.73 s</title></path>
+<path class="barra-h" d="M546.33,336 V277.29 Q546.33,275.29 548.33,275.29 H549.57 Q551.57,275.29 551.57,277.29 V336"><title>1,710 to 1,720 Hz: 0.42 s</title></path>
+<path class="barra-h" d="M553.57,336 V196.33 Q553.57,194.33 555.57,194.33 H556.81 Q558.81,194.33 558.81,196.33 V336"><title>1,720 to 1,730 Hz: 0.98 s</title></path>
+<path class="barra-h" d="M560.81,336 V226.69 Q560.81,224.69 562.81,224.69 H564.05 Q566.05,224.69 566.05,226.69 V336"><title>1,730 to 1,740 Hz: 0.77 s</title></path>
+<path class="barra-h" d="M568.05,336 V270.54 Q568.05,268.54 570.05,268.54 H571.30 Q573.30,268.54 573.30,270.54 V336"><title>1,740 to 1,750 Hz: 0.46 s</title></path>
+<path class="barra-h" d="M575.30,336 V272.23 Q575.30,270.23 577.30,270.23 H578.54 Q580.54,270.23 580.54,272.23 V336"><title>1,750 to 1,760 Hz: 0.45 s</title></path>
+<path class="barra-h" d="M582.54,336 V214.89 Q582.54,212.89 584.54,212.89 H585.78 Q587.78,212.89 587.78,214.89 V336"><title>1,760 to 1,770 Hz: 0.85 s</title></path>
+<path class="barra-h" d="M589.78,336 V300.90 Q589.78,298.90 591.78,298.90 H593.02 Q595.02,298.90 595.02,300.90 V336"><title>1,770 to 1,780 Hz: 0.26 s</title></path>
+<path class="barra-h" d="M597.02,336 V302.58 Q597.02,300.58 599.02,300.58 H600.26 Q602.26,300.58 602.26,302.58 V336"><title>1,780 to 1,791 Hz: 0.24 s</title></path>
+<path class="barra-h" d="M604.26,336 V289.09 Q604.26,287.09 606.26,287.09 H607.51 Q609.51,287.09 609.51,289.09 V336"><title>1,791 to 1,801 Hz: 0.34 s</title></path>
+<path class="barra-h" d="M611.51,336 V277.29 Q611.51,275.29 613.51,275.29 H614.75 Q616.75,275.29 616.75,277.29 V336"><title>1,801 to 1,812 Hz: 0.42 s</title></path>
+<path class="barra-h" d="M618.75,336 V240.18 Q618.75,238.18 620.75,238.18 H621.99 Q623.99,238.18 623.99,240.18 V336"><title>1,812 to 1,822 Hz: 0.67 s</title></path>
+<path class="barra-h" d="M625.99,336 V233.44 Q625.99,231.44 627.99,231.44 H629.23 Q631.23,231.44 631.23,233.44 V336"><title>1,822 to 1,833 Hz: 0.72 s</title></path>
+<path class="barra-h" d="M633.23,336 V238.50 Q633.23,236.50 635.23,236.50 H636.47 Q638.47,236.50 638.47,238.50 V336"><title>1,833 to 1,843 Hz: 0.68 s</title></path>
+<path class="barra-h" d="M640.47,336 V285.72 Q640.47,283.72 642.47,283.72 H643.72 Q645.72,283.72 645.72,285.72 V336"><title>1,843 to 1,854 Hz: 0.36 s</title></path>
+<path class="barra-h" d="M647.72,336 V275.60 Q647.72,273.60 649.72,273.60 H650.96 Q652.96,273.60 652.96,275.60 V336"><title>1,854 to 1,865 Hz: 0.43 s</title></path>
+<path class="barra-h" d="M654.96,336 V250.30 Q654.96,248.30 656.96,248.30 H658.20 Q660.20,248.30 660.20,250.30 V336"><title>1,865 to 1,875 Hz: 0.60 s</title></path>
+<path class="barra-h" d="M662.20,336 V268.85 Q662.20,266.85 664.20,266.85 H665.44 Q667.44,266.85 667.44,268.85 V336"><title>1,875 to 1,886 Hz: 0.48 s</title></path>
+<path class="barra-h" d="M669.44,336 V304.27 Q669.44,302.27 671.44,302.27 H672.68 Q674.68,302.27 674.68,304.27 V336"><title>1,886 to 1,897 Hz: 0.23 s</title></path>
+<path class="barra-h" d="M676.68,336 V304.27 Q676.68,302.27 678.68,302.27 H679.93 Q681.93,302.27 681.93,304.27 V336"><title>1,897 to 1,908 Hz: 0.23 s</title></path>
+<path class="barra-h" d="M683.93,336 V299.21 Q683.93,297.21 685.93,297.21 H687.17 Q689.17,297.21 689.17,299.21 V336"><title>1,908 to 1,919 Hz: 0.27 s</title></path>
+<path class="barra-h" d="M691.17,336 V275.60 Q691.17,273.60 693.17,273.60 H694.41 Q696.41,273.60 696.41,275.60 V336"><title>1,919 to 1,930 Hz: 0.43 s</title></path>
+<path class="barra-h" d="M698.41,336 V213.20 Q698.41,211.20 700.41,211.20 H701.65 Q703.65,211.20 703.65,213.20 V336"><title>1,930 to 1,942 Hz: 0.86 s</title></path>
+<path class="barra-h" d="M705.65,336 V159.23 Q705.65,157.23 707.65,157.23 H708.89 Q710.89,157.23 710.89,159.23 V336"><title>1,942 to 1,953 Hz: 1.23 s</title></path>
+<path class="barra-h" d="M712.89,336 V253.67 Q712.89,251.67 714.89,251.67 H716.14 Q718.14,251.67 718.14,253.67 V336"><title>1,953 to 1,964 Hz: 0.58 s</title></path>
+<path class="barra-h" d="M720.14,336 V284.03 Q720.14,282.03 722.14,282.03 H723.38 Q725.38,282.03 725.38,284.03 V336"><title>1,964 to 1,976 Hz: 0.37 s</title></path>
+<path class="barra-h" d="M727.38,336 V223.32 Q727.38,221.32 729.38,221.32 H730.62 Q732.62,221.32 732.62,223.32 V336"><title>1,976 to 1,987 Hz: 0.79 s</title></path>
+<path class="barra-h" d="M734.62,336 V326.19 Q734.62,324.19 736.62,324.19 H737.86 Q739.86,324.19 739.86,326.19 V336"><title>1,987 to 1,998 Hz: 0.08 s</title></path>
+<path class="barra-h" d="M741.86,336 V230.06 Q741.86,228.06 743.86,228.06 H745.10 Q747.10,228.06 747.10,230.06 V336"><title>1,998 to 2,010 Hz: 0.74 s</title></path>
+<path class="barra-h" d="M749.10,336 V260.42 Q749.10,258.42 751.10,258.42 H752.34 Q754.34,258.42 754.34,260.42 V336"><title>2,010 to 2,022 Hz: 0.53 s</title></path>
+<path class="barra-h" d="M756.34,336 V250.30 Q756.34,248.30 758.34,248.30 H759.59 Q761.59,248.30 761.59,250.30 V336"><title>2,022 to 2,033 Hz: 0.60 s</title></path>
+<path class="barra-h" d="M763.59,336 V265.48 Q763.59,263.48 765.59,263.48 H766.83 Q768.83,263.48 768.83,265.48 V336"><title>2,033 to 2,045 Hz: 0.50 s</title></path>
+<path class="barra-h" d="M770.83,336 V204.77 Q770.83,202.77 772.83,202.77 H774.07 Q776.07,202.77 776.07,204.77 V336"><title>2,045 to 2,057 Hz: 0.92 s</title></path>
+<path class="barra-h" d="M778.07,336 V198.02 Q778.07,196.02 780.07,196.02 H781.31 Q783.31,196.02 783.31,198.02 V336"><title>2,057 to 2,069 Hz: 0.96 s</title></path>
+<path class="barra-h" d="M785.31,336 V88.40 Q785.31,86.40 787.31,86.40 H788.55 Q790.55,86.40 790.55,88.40 V336"><title>2,069 to 2,081 Hz: 1.72 s</title></path>
+<path class="barra-h" d="M792.55,336 V221.63 Q792.55,219.63 794.55,219.63 H795.80 Q797.80,219.63 797.80,221.63 V336"><title>2,081 to 2,093 Hz: 0.80 s</title></path>
+<path class="barra-h" d="M799.80,336 V238.50 Q799.80,236.50 801.80,236.50 H803.04 Q805.04,236.50 805.04,238.50 V336"><title>2,093 to 2,105 Hz: 0.68 s</title></path>
+<path class="barra-h" d="M807.04,336 V307.64 Q807.04,305.64 809.04,305.64 H810.28 Q812.28,305.64 812.28,307.64 V336"><title>2,105 to 2,117 Hz: 0.21 s</title></path>
+<path class="barra-h" d="M814.28,336 V275.60 Q814.28,273.60 816.28,273.60 H817.52 Q819.52,273.60 819.52,275.60 V336"><title>2,117 to 2,130 Hz: 0.43 s</title></path>
+<path class="barra-h" d="M821.52,336 V292.46 Q821.52,290.46 823.52,290.46 H824.76 Q826.76,290.46 826.76,292.46 V336"><title>2,130 to 2,142 Hz: 0.31 s</title></path>
+<path class="barra-h" d="M828.76,336 V316.08 Q828.76,314.08 830.76,314.08 H832.01 Q834.01,314.08 834.01,316.08 V336"><title>2,142 to 2,154 Hz: 0.15 s</title></path>
+<path class="barra-h" d="M836.01,336 V304.27 Q836.01,302.27 838.01,302.27 H839.25 Q841.25,302.27 841.25,304.27 V336"><title>2,154 to 2,167 Hz: 0.23 s</title></path>
+<path class="barra-h" d="M843.25,336 V282.35 Q843.25,280.35 845.25,280.35 H846.49 Q848.49,280.35 848.49,282.35 V336"><title>2,167 to 2,179 Hz: 0.38 s</title></path>
+<path class="barra-h" d="M850.49,336 V213.20 Q850.49,211.20 852.49,211.20 H853.73 Q855.73,211.20 855.73,213.20 V336"><title>2,179 to 2,192 Hz: 0.86 s</title></path>
+<path class="barra-h" d="M857.73,336 V255.36 Q857.73,253.36 859.73,253.36 H860.97 Q862.97,253.36 862.97,255.36 V336"><title>2,192 to 2,205 Hz: 0.57 s</title></path>
+<path class="barra-h" d="M864.97,336 V329.57 Q864.97,327.57 866.97,327.57 H868.22 Q870.22,327.57 870.22,329.57 V336"><title>2,205 to 2,217 Hz: 0.06 s</title></path>
+<path class="barra-h" d="M872.22,336 V321.13 Q872.22,319.13 874.22,319.13 H875.46 Q877.46,319.13 877.46,321.13 V336"><title>2,217 to 2,230 Hz: 0.12 s</title></path>
+<path class="barra-h" d="M886.70,336 V329.57 Q886.70,327.57 888.70,327.57 H889.94 Q891.94,327.57 891.94,329.57 V336"><title>2,243 to 2,256 Hz: 0.06 s</title></path>
+<text class="pico-t" x="556.2" y="188.3" text-anchor="middle">1,725</text>
+<text class="pico-t" x="628.6" y="225.4" text-anchor="middle">1,827</text>
+<text class="pico-t" x="708.3" y="151.2" text-anchor="middle">1,947</text>
+<text class="pico-t" x="787.9" y="80.4" text-anchor="middle">2,075</text>
+<text class="pico-t" x="853.1" y="205.2" text-anchor="middle">2,186</text>
+<line class="base" x1="48" x2="944" y1="336" y2="336"/>
+<line class="ref" x1="332.3" x2="332.3" y1="40" y2="336"/>
+<text class="ref-t" x="338.3" y="20" text-anchor="start">1,442.7 Hz</text>
+<text class="ref-t suave" x="338.3" y="36" text-anchor="start">lowest stable</text>
+<line class="ref" x1="854.6" x2="854.6" y1="40" y2="336"/>
+<text class="ref-t" x="848.6" y="20" text-anchor="end">2,188.3 Hz</text>
+<text class="ref-t suave" x="848.6" y="36" text-anchor="end">highest stable</text>
+</svg>

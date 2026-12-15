@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 0.6.0 · 2026-12-14
+
+* Nueva sección de análisis espectral: distribución de alturas, niveles estables por muestra y hallazgos.
+* Cada muestra muestra su rango de altura y enlaza a su espectrograma y espectro promedio.
+
 ## 0.5.2 · 2026-12-13
 
 * Contacto del autor para solicitar el modelo 3D.

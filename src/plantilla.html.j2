@@ -25,6 +25,7 @@
     <nav aria-label="Secciones">
       <a href="#pieza">{{ t.nav.pieza }}</a>
       <a href="#audios">{{ t.nav.sonido }}</a>
+      <a href="#analisis">{{ t.nav.analisis }}</a>
       <a href="#fotografias">{{ t.nav.fotos }}</a>
       <a href="#modelo-3d">{{ t.nav.modelo }}</a>
       <a href="#creditos">{{ t.nav.creditos }}</a>
@@ -87,23 +88,57 @@
         <dl class="m-datos">
           <div><dt>{{ t.sonido.duracion }}</dt><dd>{{ m.duracion_es if t.lang == 'es' else m.duracion_en }} {{ t.sonido.seg }}</dd></div>
           <div><dt>{{ t.sonido.formato }}</dt><dd>WAV {{ m.sr_txt[t.lang] }} kHz, {{ m.bits }} bit, {{ t.sonido.stereo if m.canales == 2 else 'mono' }}</dd></div>
-          <div><dt>{{ t.sonido.f0 }}</dt><dd>{% if m.f0 %}{{ m.f0 }}{% else %}{{ t.sonido.f0_pendiente }}{% endif %}</dd></div>
+          {% if m.espectral %}<div><dt>{{ t.analisis.rango }}</dt><dd><a href="#analisis">{{ m.espectral.rango_hz[0]|num(t.lang) }}{{ t.analisis.a }}{{ m.espectral.rango_hz[1]|num(t.lang) }} Hz</a></dd></div>{% endif %}
         </dl>
         <div class="m-acciones">
           <span class="lbl">{{ t.sonido.descargar }}</span>
           <a href="{{ raiz }}audio/{{ m.archivo }}.wav" download>{{ t.sonido.descargar_wav }}</a>
           <a href="{{ raiz }}audio/{{ m.archivo }}.mp3" download>{{ t.sonido.descargar_mp3 }}</a>
           <button type="button" class="link" data-copiar="#muestra-{{ m.id }}" data-ok="{{ t.sonido.copiado }}">{{ t.sonido.copiar_enlace }}</button>
+          {% if m.espectral %}
+          <span class="lbl">{{ t.analisis.graficos }}</span>
+          <a href="{{ raiz }}assets/img/analisis/{{ m.archivo }}_espectrograma.webp" target="_blank" rel="noopener">{{ t.analisis.espectrograma }}</a>
+          <a href="{{ raiz }}assets/img/analisis/{{ m.archivo }}_espectro.webp" target="_blank" rel="noopener">{{ t.analisis.espectro }}</a>
+          {% endif %}
         </div>
       </li>
     {% endfor %}
     </ol>
-    <p class="nota">{{ t.sonido.nota_analisis }}</p>
     <div class="licencia">
       <h3>{{ t.sonido.licencia_titulo }}</h3>
       <p>{{ t.sonido.licencia }} <a href="https://creativecommons.org/licenses/by/4.0/deed.{{ t.lang }}" rel="license">CC BY 4.0</a></p>
       <p><span class="lbl">{{ t.sonido.atribucion_label }}</span> {{ t.sonido.atribucion }}</p>
     </div>
+  </div>
+</section>
+
+<section id="analisis" class="analisis" aria-labelledby="analisis-t">
+  <div class="ancho">
+    <h2 id="analisis-t">{{ t.analisis.titulo }}</h2>
+    <p class="intro">{{ t.analisis.intro_html }}</p>
+    <figure class="fig-hist" id="figura-histograma">
+      <div class="hist-scroll" tabindex="0">
+{% include "figuras/histograma_" ~ t.lang ~ ".svg" %}
+      </div>
+      <figcaption>{{ t.analisis.figura_pie_html }}</figcaption>
+    </figure>
+    <h3>{{ t.analisis.tabla_titulo }}</h3>
+    <div class="tabla-scroll"><table class="tabla">
+      <thead><tr><th scope="col">{{ t.analisis.col_muestra }}</th><th scope="col">{{ t.analisis.col_duracion }}</th><th scope="col">{{ t.analisis.col_niveles }}</th><th scope="col">{{ t.analisis.col_rango }}</th></tr></thead>
+      <tbody>
+      {% for m in muestras if m.espectral %}
+        <tr><th scope="row"><a href="#muestra-{{ m.id }}">{{ m.titulo[t.lang] }}</a></th><td>{{ m.espectral.duracion_s|num(t.lang, 2) }}</td><td>{% for f in m.espectral.niveles_hz %}{{ f|num(t.lang, 1) }}{% if not loop.last %}{{ t.analisis.sep_niveles }}{% endif %}{% endfor %}</td><td>{{ m.espectral.rango_hz[0]|num(t.lang) }}{{ t.analisis.a }}{{ m.espectral.rango_hz[1]|num(t.lang) }}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table></div>
+    <p class="fuente">{{ t.analisis.fuente }}</p>
+    <h3>{{ t.analisis.hallazgos_titulo }}</h3>
+    <ol class="hallazgos">
+    {% for h in t.analisis.hallazgos_html %}
+      <li>{{ h }}</li>
+    {% endfor %}
+    </ol>
+    <p class="nota">{{ t.analisis.pendiente }}</p>
   </div>
 </section>
 

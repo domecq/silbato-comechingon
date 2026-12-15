@@ -159,3 +159,31 @@ dd{margin:0}
 .barra,.boton,.sello,dt,figcaption,.fuente{font-size:105%}
 /* Alegreya usa números de estilo antiguo; en datos, títulos y tiempos van alineados */
 h1,h2,h3,.num,.tiempo,dd,.m-datos,.sello,.pie,.barra,.descargas{font-variant-numeric:lining-nums tabular-nums}
+
+/* análisis espectral (0.6.0) */
+.analisis{padding:clamp(48px,7vw,96px) 0}
+.fig-hist{margin:0 0 8px}
+.hist-scroll{overflow-x:auto}
+.hist{display:block;width:100%;min-width:720px;height:auto;font-family:var(--sans)}
+.hist .barra-h{fill:var(--arcilla)}
+.hist .barra-h:hover{fill:var(--arcilla-ink)}
+.hist .grilla{stroke:var(--linea);stroke-width:1}
+.hist .base{stroke:var(--ink);stroke-width:1}
+.hist .marca-eje{stroke:var(--suave)}
+.hist .eje{fill:var(--suave);font-size:13px}
+.hist .ref{stroke:var(--ink);stroke-width:1;stroke-dasharray:3 4}
+.hist .ref-t{fill:var(--ink);font-size:13px}
+.hist .pico-t{fill:var(--ink);font-size:12px;paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.hist .ref-t.suave{fill:var(--suave)}
+.fig-hist figcaption{font-size:14px;color:var(--suave);max-width:80ch;margin-top:12px}
+.fig-hist figcaption b{color:var(--ink);font-weight:500}
+.tabla-scroll{overflow-x:auto}
+.tabla{border-collapse:collapse;width:100%;font:15px/1.45 var(--sans);font-variant-numeric:tabular-nums;border-top:1px solid var(--ink)}
+.tabla th,.tabla td{text-align:left;padding:10px 16px 10px 0;border-bottom:1px solid var(--linea);vertical-align:top}
+.tabla thead th{font-weight:400;font-size:13px;color:var(--suave)}
+.tabla tbody th{font-weight:500;white-space:nowrap}
+.analisis .fuente{font-size:13px;color:var(--suave)}
+.hallazgos{max-width:72ch;padding-left:1.3em}
+.hallazgos li{margin-bottom:.8em}
+.hallazgos b{font-weight:500}
+.m-datos dd a{text-decoration-color:var(--linea)}

@@ -8,6 +8,8 @@ Entradas:
   src/versiones.yaml      versión vigente y registro de cambios
   src/muestras.json       metadatos editables de cada muestra
   src/analisis.json       datos técnicos y forma de onda (tools/analizar_muestras.py)
+  src/analisis_espectral.json  niveles y rango de altura por muestra (analisis-silbato)
+  src/figuras/            histograma de alturas por idioma (figuras.py de analisis-silbato)
   static/                 assets, audio y modelo; se copian tal cual
 
 Salida: dist/index.html (español), dist/en/index.html (inglés), CHANGELOG.md
@@ -64,6 +66,7 @@ def main():
                  for r in yaml.safe_load((SRC / "versiones.yaml").read_text())]
     muestras = json.loads((SRC / "muestras.json").read_text())["muestras"]
     analisis = json.loads((SRC / "analisis.json").read_text())
+    espectral = json.loads((SRC / "analisis_espectral.json").read_text())["muestras"]
 
     ondas = {}
     for m in muestras:
@@ -77,6 +80,7 @@ def main():
         m["canales"] = a["canales"]
         m["bits"] = bits_wav(STATIC / "audio" / f'{m["archivo"]}.wav')
         ondas[m["id"]] = a["onda"]
+        m["espectral"] = espectral.get(str(m["id"]))
 
     if DIST.exists():
         shutil.rmtree(DIST)
@@ -84,6 +88,7 @@ def main():
 
     env = Environment(loader=FileSystemLoader(SRC), autoescape=True,
                       undefined=StrictUndefined, trim_blocks=True, lstrip_blocks=True)
+    env.filters["num"] = num
     plantilla = env.get_template("plantilla.html.j2")
 
     for lang, (carpeta, raiz, otra) in IDIOMAS.items():
@@ -113,6 +118,14 @@ def main():
     print(f"dist/ generado, versión {versiones[0]['version']}")
 
 
+def num(x, lang, dec=0):
+    """Número con separadores del idioma: 1.729,7 (es) o 1,729.7 (en)."""
+    txt = f"{x:,.{dec}f}"
+    if lang == "es":
+        txt = txt.replace(",", "\x00").replace(".", ",").replace("\x00", ".")
+    return txt
+
+
 def _modelo(m):
     """Normaliza la entrada 'modelo' de versiones.yaml.
 
@@ -132,6 +145,14 @@ def _marcar_html(t):
     from markupsafe import Markup
     t = json.loads(json.dumps(t))
     t["creditos"]["citar"] = Markup(t["creditos"]["citar"])
+    # Las claves que terminan en _html traen marcado propio (negritas, enlaces).
+    def marcar(d):
+        for k, v in d.items():
+            if isinstance(v, dict):
+                marcar(v)
+            elif k.endswith("_html"):
+                d[k] = [Markup(x) for x in v] if isinstance(v, list) else Markup(v)
+    marcar(t)
     return t
 
 

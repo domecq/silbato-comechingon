@@ -6,6 +6,22 @@
 # Los enlaces públicos (#audios, #muestra-N, audio/silbato_muestra_N.wav)
 # no cambian entre versiones; el museo los usa como referencia.
 
+- version: "0.6.0"
+  fecha: "2026-12-14"
+  modelo:
+    version: "0.4"
+    tipo: texturizado
+    descargable: false
+    glb: "silbato_texturizado_v0.4.glb"
+    stl: "silbato_texturizado_v0.4.stl"
+  cambios:
+    es:
+      - "Nueva sección de análisis espectral: distribución de alturas, niveles estables por muestra y hallazgos."
+      - "Cada muestra muestra su rango de altura y enlaza a su espectrograma y espectro promedio."
+    en:
+      - "New spectral analysis section: pitch distribution, stable levels by sample and findings."
+      - "Each sample shows its pitch range and links to its spectrogram and average spectrum."
+
 - version: "0.5.2"
   fecha: "2026-12-13"
   modelo:

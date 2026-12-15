@@ -1,0 +1,12 @@
+{
+ "_nota": "Resultados de niveles_altura.py (repo domecq/analisis-silbato) sobre las siete muestras de diciembre de 2026. Coinciden con la Tabla 3 de Peralta (2026). El histograma de src/figuras sale de figuras.py.",
+ "muestras": {
+  "1": {"duracion_s": 4.63,  "niveles_hz": [1729.7, 1832.6, 2090.2], "rango_hz": [1720, 2162]},
+  "2": {"duracion_s": 11.88, "niveles_hz": [1672.8, 1787.1, 1931.1, 2130.0], "rango_hz": [1523, 2157]},
+  "3": {"duracion_s": 11.88, "niveles_hz": [1673.6, 1946.8], "rango_hz": [1587, 2129]},
+  "4": {"duracion_s": 16.13, "niveles_hz": [1734.4, 1824.5, 2011.9, 2188.3], "rango_hz": [1615, 2224]},
+  "5": {"duracion_s": 9.38,  "niveles_hz": [1442.7, 1614.2, 1671.1, 1836.6], "rango_hz": [1384, 1879]},
+  "6": {"duracion_s": 17.63, "niveles_hz": [1721.5, 2071.9], "rango_hz": [1461, 2123]},
+  "7": {"duracion_s": 15.13, "niveles_hz": [1550.8, 1606.5, 1682.0, 1804.8, 1875.7, 1981.0, 2073.9], "rango_hz": [1190, 2138]}
+ }
+}
