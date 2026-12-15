@@ -116,10 +116,15 @@
 <path class="barra-h" d="M872.22,336 V321.13 Q872.22,319.13 874.22,319.13 H875.46 Q877.46,319.13 877.46,321.13 V336"><title>2.217 a 2.230 Hz: 0,12 s</title></path>
 <path class="barra-h" d="M886.70,336 V329.57 Q886.70,327.57 888.70,327.57 H889.94 Q891.94,327.57 891.94,329.57 V336"><title>2.243 a 2.256 Hz: 0,06 s</title></path>
 <text class="pico-t" x="556.2" y="188.3" text-anchor="middle">1.725</text>
+<text class="pico-n" x="556.2" y="173.3" text-anchor="middle">La6 −35</text>
 <text class="pico-t" x="628.6" y="225.4" text-anchor="middle">1.827</text>
+<text class="pico-n" x="628.6" y="210.4" text-anchor="middle">La#6 −35</text>
 <text class="pico-t" x="708.3" y="151.2" text-anchor="middle">1.947</text>
+<text class="pico-n" x="708.3" y="136.2" text-anchor="middle">Si6 −25</text>
 <text class="pico-t" x="787.9" y="80.4" text-anchor="middle">2.075</text>
+<text class="pico-n" x="787.9" y="65.4" text-anchor="middle">Do7 −15</text>
 <text class="pico-t" x="853.1" y="205.2" text-anchor="middle">2.186</text>
+<text class="pico-n" x="853.1" y="190.2" text-anchor="middle">Do#7 −25</text>
 <line class="base" x1="48" x2="944" y1="336" y2="336"/>
 <line class="ref" x1="332.3" x2="332.3" y1="40" y2="336"/>
 <text class="ref-t" x="338.3" y="20" text-anchor="start">1.442,7 Hz</text>

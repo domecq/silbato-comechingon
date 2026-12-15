@@ -55,7 +55,7 @@ es:
   analisis:
     titulo: "Análisis espectral"
     intro_html: "Resultados de las siete muestras de diciembre de 2026. La frecuencia fundamental se estimó cuadro a cuadro con pYIN y se refinó con el pico espectral interpolado; los espectros usan una STFT con ventana Hann, N_FFT 8192 y salto 1024, sin remuestrear. El método completo está en Peralta (2026) y el código, en el <a href=\"https://github.com/domecq/analisis-silbato\">repositorio del análisis</a>."
-    figura_pie_html: "<b>Distribución de alturas.</b> Tiempo acumulado en alturas estables de las siete muestras, en pasos de 10 cents (un cuadro es estable cuando la altura varía menos de 15 cents a lo largo de cinco cuadros, unos 58 ms). Total: 33,4 s. Los números marcan las zonas donde el intérprete se detuvo más tiempo."
+    figura_pie_html: "<b>Distribución de alturas.</b> Tiempo acumulado en alturas estables de las siete muestras, en pasos de 10 cents (un cuadro es estable cuando la altura varía menos de 15 cents a lo largo de cinco cuadros, unos 58 ms). Total: 33,4 s. Los números marcan las zonas donde el intérprete se detuvo más tiempo. Arriba de cada valor en Hz figura la nota temperada más cercana (La4 = 440 Hz) y su desvío en cents."
     tabla_titulo: "Niveles de altura por muestra"
     col_muestra: "Muestra"
     col_duracion: "Duración (s)"
@@ -195,7 +195,7 @@ en:
   analisis:
     titulo: "Spectral analysis"
     intro_html: "Results for the seven samples recorded in December 2026. The fundamental frequency was estimated frame by frame with pYIN and refined with the interpolated spectral peak; spectra use an STFT with a Hann window, N_FFT 8192 and hop 1024, without resampling. The full method is described in Peralta (2026) and the code is in the <a href=\"https://github.com/domecq/analisis-silbato\">analysis repository</a>."
-    figura_pie_html: "<b>Pitch distribution.</b> Time accumulated on stable pitches across the seven samples, in 10 cent steps (a frame is stable when pitch varies by less than 15 cents over five frames, about 58 ms). Total: 33.4 s. The numbers mark the zones where the player lingered longest."
+    figura_pie_html: "<b>Pitch distribution.</b> Time accumulated on stable pitches across the seven samples, in 10 cent steps (a frame is stable when pitch varies by less than 15 cents over five frames, about 58 ms). Total: 33.4 s. The numbers mark the zones where the player lingered longest. Above each value in Hz is the nearest equal tempered note (A4 = 440 Hz) and its deviation in cents."
     tabla_titulo: "Pitch levels by sample"
     col_muestra: "Sample"
     col_duracion: "Duration (s)"

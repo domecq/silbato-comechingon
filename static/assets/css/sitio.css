@@ -175,6 +175,7 @@ h1,h2,h3,.num,.tiempo,dd,.m-datos,.sello,.pie,.barra,.descargas{font-variant-num
 .hist .ref-t{fill:var(--ink);font-size:13px}
 .hist .pico-t{fill:var(--ink);font-size:12px;paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
 .hist .ref-t.suave{fill:var(--suave)}
+.hist .pico-n{fill:var(--arcilla-ink);font-size:12px;font-weight:500;paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
 .fig-hist figcaption{font-size:14px;color:var(--suave);max-width:80ch;margin-top:12px}
 .fig-hist figcaption b{color:var(--ink);font-weight:500}
 .tabla-scroll{overflow-x:auto}
